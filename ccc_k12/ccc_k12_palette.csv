@@ -1,0 +1,20 @@
+celltype,label,col
+naive_b,Naive B,#0000FF
+memory_b,Memory B,#FF0000
+transitional_b,Transitional B,#00FF00
+mono,Monocyte,#000033
+dc,DC,#FF00B6
+pdc,pDC,#005300
+cd4_naive,CD4 naive,#FFD300
+cd4_memory,CD4 memory,#009FFF
+cd4_helper,CD4 helper,#9A4D42
+cd4_ctl,CD4 CTL,#00FFBE
+cd4_regulatory,Treg,#783FC1
+cd8_naive,CD8 naive,#1F9698
+cd8_memory,CD8 memory,#FFACFD
+cd8_ctl,CD8 CTL,#B1CC71
+mait,MAIT,#F1085C
+gdt,gdT,#FE8F42
+nkt,NKT,#DD00FF
+cd56_dim_nk,CD56dim NK,#201A01
+transitional_nk,Transitional NK,#720055

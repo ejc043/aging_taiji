@@ -1,0 +1,10 @@
+source,cd4_helper|other,cd4_memory|other,cd4_naive|other,cd8_memory|other,cd8_naive|other,memory_b|other,mono|other,naive_b|other,nkt|C0
+cd4_helper|other,14,11,8,25,17,13,12,9,29
+cd4_memory|other,11,8,5,24,16,9,11,8,27
+cd4_naive|other,7,5,1,21,14,4,9,4,22
+cd8_memory|other,19,17,15,27,17,9,11,7,28
+cd8_naive|other,8,8,5,22,16,6,12,5,25
+memory_b|other,22,19,16,23,15,9,11,7,27
+mono|other,25,21,20,29,22,14,19,12,32
+naive_b|other,21,19,16,23,14,5,12,4,27
+nkt|C0,20,19,16,28,19,11,14,8,31

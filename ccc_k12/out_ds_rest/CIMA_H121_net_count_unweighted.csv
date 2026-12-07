@@ -1,0 +1,11 @@
+source,cd4_helper|other,cd4_naive|other,cd56_dim_nk|C0,cd8_ctl|other,cd8_memory|other,gdt|other,mait|other,memory_b|other,mono|other,naive_b|other
+cd4_helper|other,8,6,23,26,20,19,16,7,12,9
+cd4_naive|other,2,2,15,16,12,10,10,2,8,4
+cd56_dim_nk|C0,9,4,25,26,22,17,19,7,15,8
+cd8_ctl|other,10,8,20,23,19,14,15,7,12,8
+cd8_memory|other,11,9,20,21,17,14,14,4,9,6
+gdt|other,10,7,22,26,20,15,17,8,15,9
+mait|other,8,7,26,29,24,20,18,9,18,10
+memory_b|other,14,14,17,17,20,11,12,4,20,3
+mono|other,21,21,32,30,23,21,20,13,30,13
+naive_b|other,19,17,22,20,21,15,16,4,24,5

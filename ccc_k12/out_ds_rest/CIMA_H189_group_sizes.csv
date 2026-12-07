@@ -1,0 +1,13 @@
+group,N
+cd4_helper|other,231
+cd4_memory|other,708
+cd4_naive|other,1183
+cd56_dim_nk|other,135
+cd8_ctl|other,326
+cd8_memory|other,110
+gdt|other,30
+memory_b|other,401
+mono|other,782
+naive_b|other,480
+nkt|other,82
+pdc|other,67

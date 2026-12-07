@@ -1,0 +1,17 @@
+group,N
+cd4_helper|other,1199
+cd4_memory|other,290
+cd4_naive|other,2999
+cd4_regulatory|other,270
+cd56_dim_nk|C0,573
+cd8_ctl|C0,280
+cd8_ctl|other,280
+cd8_memory|other,324
+cd8_naive|other,1005
+dc|other,26
+gdt|other,268
+mait|other,316
+mono|other,703
+naive_b|other,470
+pdc|other,49
+transitional_b|other,194

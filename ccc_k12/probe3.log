@@ -1,0 +1,10 @@
+ 06:57:53 up 13 days, 15:47,  0 users,  load average: 137.02, 145.38, 145.08
+awk: cmd. line:1: {print , , int(/60)}
+awk: cmd. line:1:        ^ syntax error
+awk: cmd. line:1: {print , , int(/60)}
+awk: cmd. line:1:          ^ syntax error
+awk: cmd. line:1: {print , , int(/60)}
+awk: cmd. line:1:                 ^ unterminated regexp
+awk: cmd. line:2: {print , , int(/60)}
+awk: cmd. line:2:                     ^ unexpected newline or end of string
+512

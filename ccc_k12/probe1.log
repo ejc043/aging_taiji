@@ -1,0 +1,7 @@
+awk: cmd. line:1: {print /1048576}
+awk: cmd. line:1:         ^ unterminated regexp
+awk: cmd. line:1: {print /1048576}
+awk: cmd. line:1:                 ^ unexpected newline or end of string
+
+              total        used        free      shared  buff/cache   available
+Mem:            251          17         230           1           3         230

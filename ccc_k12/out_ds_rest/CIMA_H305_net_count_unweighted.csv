@@ -1,0 +1,17 @@
+source,cd4_helper|other,cd4_memory|other,cd4_naive|other,cd4_regulatory|other,cd56_dim_nk|other,cd8_ctl|other,cd8_memory|other,cd8_naive|other,gdt|C0,mait|other,memory_b|other,mono|other,naive_b|other,nkt|C0,nkt|other,transitional_b|other
+cd4_helper|other,10,8,7,7,23,22,22,17,16,10,10,12,10,19,17,10
+cd4_memory|other,9,8,3,7,21,22,21,13,16,6,7,12,7,19,17,6
+cd4_naive|other,7,5,2,1,21,17,19,13,15,4,7,11,5,16,12,6
+cd4_regulatory|other,13,14,7,10,23,19,20,14,15,7,7,12,8,18,16,8
+cd56_dim_nk|other,11,11,9,9,22,21,22,16,16,11,7,12,7,19,18,7
+cd8_ctl|other,11,11,9,8,20,19,19,14,14,12,5,8,6,16,15,7
+cd8_memory|other,13,13,10,12,23,20,21,16,16,10,6,14,7,20,15,8
+cd8_naive|other,8,5,2,3,18,17,17,14,12,5,5,10,6,13,10,6
+gdt|C0,14,13,10,13,23,24,23,16,17,12,6,14,8,21,17,7
+mait|other,8,5,0,5,20,19,20,12,16,9,6,10,4,16,15,4
+memory_b|other,19,19,17,16,19,27,18,16,14,20,8,24,8,16,13,8
+mono|other,26,25,24,25,33,34,31,27,25,27,19,34,18,30,25,20
+naive_b|other,20,20,16,17,23,30,18,16,14,19,7,25,6,17,16,9
+nkt|C0,12,11,10,9,22,18,20,15,16,13,6,13,6,19,15,8
+nkt|other,9,8,6,7,21,20,18,15,14,14,5,10,6,17,15,7
+transitional_b|other,23,23,18,20,23,30,21,18,15,23,10,27,9,20,18,11

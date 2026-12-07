@@ -1,0 +1,8 @@
+source,cd4_helper|other,cd4_naive|other,cd56_dim_nk|other,cd8_ctl|other,cd8_memory|other,mono|other,nkt|other
+cd4_helper|other,16,13,16,24,19,16,21
+cd4_naive|other,13,9,17,23,18,15,17
+cd56_dim_nk|other,12,9,17,23,16,14,18
+cd8_ctl|other,17,14,17,22,20,20,17
+cd8_memory|other,16,13,16,21,17,15,15
+mono|other,29,27,26,29,28,37,23
+nkt|other,18,13,16,22,19,19,17

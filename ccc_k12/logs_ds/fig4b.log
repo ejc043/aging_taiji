@@ -1,0 +1,28 @@
+donors with output: 60 
+comparisons (donor x sender cell type): 205 
+          s_ct     N
+        <char> <int>
+1:     cd8_ctl    49
+2:  cd8_memory    49
+3:         nkt    42
+4: cd56_dim_nk    35
+5:         gdt    13
+6:        mait    11
+7:     cd4_ctl     4
+8:  cd4_helper     2
+null device 
+          1 
+                 variable            p       med     n
+                   <fctr>        <num>     <num> <int>
+1: Number of interactions 1.404888e-09 0.2287898    60
+2:   Interaction strength 5.569677e-10 0.1480518    60
+Picking joint bandwidth of 0.0902
+Picking joint bandwidth of 0.0749
+Picking joint bandwidth of 0.0902
+Picking joint bandwidth of 0.0749
+pairs in D/F: 79 
+null device 
+          1 
+null device 
+          1 
+done

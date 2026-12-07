@@ -1,0 +1,230 @@
+source,target,ligand,receptor,prob,pval,interaction_name,interaction_name_2,pathway_name,annotation,evidence,donor,mode
+cd56_dim_nk|other,mono|other,CCL5,CCR1,0.031904748159599,0,CCL5_CCR1,CCL5 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+memory_b|other,mono|other,CCL5,CCR1,0.00678751096617938,0,CCL5_CCR1,CCL5 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,mono|other,CCL5,CCR1,0.00930435843695936,0,CCL5_CCR1,CCL5 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+nkt|other,mono|other,CCL5,CCR1,0.033268320188936,0,CCL5_CCR1,CCL5 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,CCL3,CCR1,0.000123777700589767,0,CCL3_CCR1,CCL3 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,mono|other,CCL3,CCR1,0.00229423014427399,0,CCL3_CCR1,CCL3 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,CCL3L1,CCR1,0.00322160188863061,0,CCL3L1_CCR1,CCL3L1 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+nkt|other,mono|other,CCL3L1,CCR1,0.000782862315794289,0,CCL3L1_CCR1,CCL3L1 - CCR1,CCL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,MIF,CD74_CXCR4,0.20634535388418,0.03,MIF_CD74_CXCR4,MIF - (CD74+CXCR4),MIF,Secreted Signaling,PMID: 29637711; PMID: 24760155,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,MIF,CD74_CXCR4,0.286247146891966,0,MIF_CD74_CXCR4,MIF - (CD74+CXCR4),MIF,Secreted Signaling,PMID: 29637711; PMID: 24760155,CIMA_H286,unweighted
+memory_b|other,memory_b|other,MIF,CD74_CXCR4,0.313458158182898,0,MIF_CD74_CXCR4,MIF - (CD74+CXCR4),MIF,Secreted Signaling,PMID: 29637711; PMID: 24760155,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,MIF,CD74_CD44,0.209308255890487,0,MIF_CD74_CD44,MIF - (CD74+CD44),MIF,Secreted Signaling,PMID: 29637711; PMID: 26175090,CIMA_H286,unweighted
+memory_b|other,memory_b|other,MIF,CD74_CD44,0.231578370139593,0,MIF_CD74_CD44,MIF - (CD74+CD44),MIF,Secreted Signaling,PMID: 29637711; PMID: 26175090,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,MIF,CD74_CD44,0.240408510458844,0,MIF_CD74_CD44,MIF - (CD74+CD44),MIF,Secreted Signaling,PMID: 29637711; PMID: 26175090,CIMA_H286,unweighted
+memory_b|other,mono|other,MIF,CD74_CD44,0.264879137109781,0,MIF_CD74_CD44,MIF - (CD74+CD44),MIF,Secreted Signaling,PMID: 29637711; PMID: 26175090,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,IL16,CD4,0.0121104841610382,0,IL16_CD4,IL16 - CD4,IL16,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+memory_b|other,mono|other,IL16,CD4,0.0135179632300169,0,IL16_CD4,IL16 - CD4,IL16,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,mono|other,IL16,CD4,0.00313295878764751,0,IL16_CD4,IL16 - CD4,IL16,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+nkt|other,mono|other,IL16,CD4,0.00120421144632961,0,IL16_CD4,IL16 - CD4,IL16,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,memory_b|other,TNFSF13,TNFRSF13B,0.034874004243859,0,TNFSF13_TNFRSF13B,TNFSF13 - TNFRSF13B,APRIL,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,memory_b|other,TNFSF13B,TNFRSF13B,0.086309498292678,0,TNFSF13B_TNFRSF13B,TNFSF13B - TNFRSF13B,BAFF,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+mono|other,memory_b|other,TNFSF13B,TNFRSF13C,0.207815924422894,0,TNFSF13B_TNFRSF13C,TNFSF13B - TNFRSF13C,BAFF,Secreted Signaling,KEGG: hsa04060,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,GZMA,F2R,0.245624698229773,0,GZMA_F2R,GZMA - F2R,PARs,Secreted Signaling,KEGG: hsa04080,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,GZMA,F2R,0.194617621537148,0,GZMA_F2R,GZMA - F2R,PARs,Secreted Signaling,KEGG: hsa04080,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,GZMA,F2R,0.277458546913734,0,GZMA_F2R,GZMA - F2R,PARs,Secreted Signaling,KEGG: hsa04080,CIMA_H286,unweighted
+nkt|other,nkt|other,GZMA,F2R,0.221784297070197,0,GZMA_F2R,GZMA - F2R,PARs,Secreted Signaling,KEGG: hsa04080,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,ANXA1,FPR1,0.308696392750115,0,ANXA1_FPR1,ANXA1 - FPR1,ANNEXIN,Secreted Signaling,PMID: 23230437,CIMA_H286,unweighted
+mono|other,mono|other,ANXA1,FPR1,0.332085442038363,0,ANXA1_FPR1,ANXA1 - FPR1,ANNEXIN,Secreted Signaling,PMID: 23230437,CIMA_H286,unweighted
+nkt|other,mono|other,ANXA1,FPR1,0.250535181407876,0,ANXA1_FPR1,ANXA1 - FPR1,ANNEXIN,Secreted Signaling,PMID: 23230437,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,LGALS9,PTPRC,0.3240999899924,0,LGALS9_CD45,LGALS9 - CD45,GALECTIN,Secreted Signaling,PMID: 30120235,CIMA_H286,unweighted
+mono|other,memory_b|other,LGALS9,PTPRC,0.296414116939144,0,LGALS9_CD45,LGALS9 - CD45,GALECTIN,Secreted Signaling,PMID: 30120235,CIMA_H286,unweighted
+mono|other,mono|other,LGALS9,PTPRC,0.307217573842336,0,LGALS9_CD45,LGALS9 - CD45,GALECTIN,Secreted Signaling,PMID: 30120235,CIMA_H286,unweighted
+mono|other,nkt|other,LGALS9,PTPRC,0.306456083105713,0,LGALS9_CD45,LGALS9 - CD45,GALECTIN,Secreted Signaling,PMID: 30120235,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,LGALS9,HAVCR2,0.00703000386500772,0,LGALS9_HAVCR2,LGALS9 - HAVCR2,GALECTIN,Secreted Signaling,PMID: 27192565,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,LGALS9,HAVCR2,0.0392273343067527,0,LGALS9_HAVCR2,LGALS9 - HAVCR2,GALECTIN,Secreted Signaling,PMID: 27192565,CIMA_H286,unweighted
+mono|other,memory_b|other,LGALS9,CD44,0.166183507782533,0,LGALS9_CD44,LGALS9 - CD44,GALECTIN,Secreted Signaling,PMID: 25065622,CIMA_H286,unweighted
+mono|other,mono|other,LGALS9,CD44,0.249784749246902,0,LGALS9_CD44,LGALS9 - CD44,GALECTIN,Secreted Signaling,PMID: 25065622,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,LGALS9,P4HB,0.124982790130224,0,LGALS9_P4HB,LGALS9 - P4HB,GALECTIN,Secreted Signaling,PMID:21670307;uniprot,CIMA_H286,unweighted
+mono|other,mono|other,LGALS9,P4HB,0.127293361538087,0,LGALS9_P4HB,LGALS9 - P4HB,GALECTIN,Secreted Signaling,PMID:21670307;uniprot,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,PPIA,BSG,0.109896481120455,0,PPIA_BSG,PPIA - BSG,CypA,Secreted Signaling,PMID: 36012604,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,PPIA,BSG,0.114903151244106,0,PPIA_BSG,PPIA - BSG,CypA,Secreted Signaling,PMID: 36012604,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,PPIA,BSG,0.084781964602719,0.04,PPIA_BSG,PPIA - BSG,CypA,Secreted Signaling,PMID: 36012604,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,PPIA,BSG,0.0966406766612131,0.02,PPIA_BSG,PPIA - BSG,CypA,Secreted Signaling,PMID: 36012604,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,COL4A3,CD44,0.00309431872919311,0,COL4A3_CD44,COL4A3 - CD44,COLLAGEN,ECM-Receptor,KEGG: hsa04512,CIMA_H286,unweighted
+memory_b|other,memory_b|other,COL4A3,CD44,0.00765019015557251,0,COL4A3_CD44,COL4A3 - CD44,COLLAGEN,ECM-Receptor,KEGG: hsa04512,CIMA_H286,unweighted
+memory_b|other,mono|other,COL4A3,CD44,0.0127148902496508,0,COL4A3_CD44,COL4A3 - CD44,COLLAGEN,ECM-Receptor,KEGG: hsa04512,CIMA_H286,unweighted
+memory_b|other,nkt|other,COL4A3,CD44,0.00375040691270772,0,COL4A3_CD44,COL4A3 - CD44,COLLAGEN,ECM-Receptor,KEGG: hsa04512,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,APP,CD74,0.00687217328682341,0,APP_CD74,APP - CD74,APP,Cell-Cell Contact,PMID: 19849849,CIMA_H286,unweighted
+mono|other,memory_b|other,APP,CD74,0.0148714450801625,0,APP_CD74,APP - CD74,APP,Cell-Cell Contact,PMID: 19849849,CIMA_H286,unweighted
+mono|other,mono|other,APP,CD74,0.0127527774411193,0,APP_CD74,APP - CD74,APP,Cell-Cell Contact,PMID: 19849849,CIMA_H286,unweighted
+mono|other,nkt|other,APP,CD74,0.00453322392745849,0,APP_CD74,APP - CD74,APP,Cell-Cell Contact,PMID: 19849849,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,PTPRC,CD22,0.29655832039513,0,PTPRC_CD22,PTPRC - CD22,CD45,Cell-Cell Contact,PMID: 12115612,CIMA_H286,unweighted
+memory_b|other,memory_b|other,PTPRC,CD22,0.270284340198947,0,PTPRC_CD22,PTPRC - CD22,CD45,Cell-Cell Contact,PMID: 12115612,CIMA_H286,unweighted
+mono|other,memory_b|other,PTPRC,CD22,0.280515138964328,0,PTPRC_CD22,PTPRC - CD22,CD45,Cell-Cell Contact,PMID: 12115612,CIMA_H286,unweighted
+nkt|other,memory_b|other,PTPRC,CD22,0.279793104076874,0,PTPRC_CD22,PTPRC - CD22,CD45,Cell-Cell Contact,PMID: 12115612,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CD48,CD244,0.0573281522859513,0,CD48_CD244A,CD48 - CD244A,CD48,Cell-Cell Contact,PMID: 26697006,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,CD48,CD244,0.0688302205152675,0,CD48_CD244A,CD48 - CD244A,CD48,Cell-Cell Contact,PMID: 26697006,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,CD48,CD244,0.0575886502192012,0,CD48_CD244A,CD48 - CD244A,CD48,Cell-Cell Contact,PMID: 26697006,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CD48,CD244,0.0408413851930049,0,CD48_CD244A,CD48 - CD244A,CD48,Cell-Cell Contact,PMID: 26697006,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,CD99,PILRA,0.0599764050366882,0,CD99_PILRA,CD99 - PILRA,CD99,Cell-Cell Contact,PMID: 18234675,CIMA_H286,unweighted
+memory_b|other,mono|other,CD99,PILRA,0.0316630679239656,0,CD99_PILRA,CD99 - PILRA,CD99,Cell-Cell Contact,PMID: 18234675,CIMA_H286,unweighted
+mono|other,mono|other,CD99,PILRA,0.0162705674238391,0,CD99_PILRA,CD99 - PILRA,CD99,Cell-Cell Contact,PMID: 18234675,CIMA_H286,unweighted
+nkt|other,mono|other,CD99,PILRA,0.0461314085676787,0,CD99_PILRA,CD99 - PILRA,CD99,Cell-Cell Contact,PMID: 18234675,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CD99,CD99,0.3467674449102,0,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,CD99,CD99,0.213869929926152,0,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CD99,CD99,0.286926794398813,0,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,CD99,CD99,0.213869929926152,0,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CD99,CD99,0.286926794398813,0,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,CD99,CD99,0.233717976117523,0.04,CD99_CD99,CD99 - CD99,CD99,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CLEC2D,KLRB1,0.214059247039634,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,CLEC2D,KLRB1,0.24176107684493,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,CLEC2D,KLRB1,0.0640385161540197,0.03,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CLEC2D,KLRB1,0.29337126886933,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CLEC2D,KLRB1,0.140347217835636,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+memory_b|other,nkt|other,CLEC2D,KLRB1,0.16045735160879,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,nkt|other,CLEC2D,KLRB1,0.199272577990655,0,CLEC2D_KLRB1,CLEC2D - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CLEC2B,KLRB1,0.27103365471939,0,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,CLEC2B,KLRB1,0.24457551821309,0,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CLEC2B,KLRB1,0.169548566359953,0,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CLEC2B,KLRB1,0.182251821760555,0,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+mono|other,nkt|other,CLEC2B,KLRB1,0.162528182285725,0,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,nkt|other,CLEC2B,KLRB1,0.109037493834465,0.03,CLEC2B_KLRB1,CLEC2B - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CD69,KLRB1,0.28495461226896,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,CD69,KLRB1,0.199589160974422,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CD69,KLRB1,0.229909003466654,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CD69,KLRB1,0.192818905229717,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+memory_b|other,nkt|other,CD69,KLRB1,0.130035536575558,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,nkt|other,CD69,KLRB1,0.151793175192786,0,CLEC2C_KLRB1,CLEC2C - KLRB1,CLEC,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,ICAM2,ITGAL_ITGB2,0.111656907257529,0,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,ICAM2,ITGAL_ITGB2,0.150854697252668,0,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,ICAM2,ITGAL_ITGB2,0.0939842676174188,0.03,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,ICAM2,ITGAL_ITGB2,0.127871012952087,0,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,ICAM2,ITGAL_ITGB2,0.0949997047132381,0.02,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,ICAM2,ITGAL_ITGB2,0.129200363402998,0,ICAM2_ITGAL_ITGB2,ICAM2 - (ITGAL+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,ICAM2,ITGAM_ITGB2,0.0697921056351983,0,ICAM2_ITGAM_ITGB2,ICAM2 - (ITGAM+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,ICAM2,ITGAM_ITGB2,0.0958792600565966,0,ICAM2_ITGAM_ITGB2,ICAM2 - (ITGAM+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,ICAM2,ITGAM_ITGB2,0.053269253881972,0,ICAM2_ITGAM_ITGB2,ICAM2 - (ITGAM+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,ICAM2,ITGAM_ITGB2,0.0687457319954127,0,ICAM2_ITGAM_ITGB2,ICAM2 - (ITGAM+ITGB2),ICAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,F11R,ITGAL_ITGB2,0.0114442771056155,0,JAM1_ITGAL_ITGB2,JAM1 - (ITGAL+ITGB2),JAM,Cell-Cell Contact,PMID: 11812992,CIMA_H286,unweighted
+mono|other,memory_b|other,F11R,ITGAL_ITGB2,0.00424880988288226,0,JAM1_ITGAL_ITGB2,JAM1 - (ITGAL+ITGB2),JAM,Cell-Cell Contact,PMID: 11812992,CIMA_H286,unweighted
+mono|other,mono|other,F11R,ITGAL_ITGB2,0.00946394174006356,0,JAM1_ITGAL_ITGB2,JAM1 - (ITGAL+ITGB2),JAM,Cell-Cell Contact,PMID: 11812992,CIMA_H286,unweighted
+mono|other,nkt|other,F11R,ITGAL_ITGB2,0.00957584491905528,0,JAM1_ITGAL_ITGB2,JAM1 - (ITGAL+ITGB2),JAM,Cell-Cell Contact,PMID: 11812992,CIMA_H286,unweighted
+mono|other,mono|other,F11R,F11R,0.000129959285569644,0,F11R_F11R,F11R - F11R,JAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-A,CD8A,0.103949327939449,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-A,CD8A,0.101135443055966,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-A,CD8A,0.101139656145328,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-A,CD8A,0.10580409401542,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-A,CD8A,0.133145845845859,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-A,CD8A,0.129655978204363,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-A,CD8A,0.129661208014902,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-A,CD8A,0.135442820081037,0,HLA-A_CD8A,HLA-A - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-B,CD8A,0.106374112308396,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-B,CD8A,0.105383869237171,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-B,CD8A,0.10524971920928,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-B,CD8A,0.108236972062071,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-B,CD8A,0.136148204410026,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-B,CD8A,0.134922640389204,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-B,CD8A,0.134756552511877,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-B,CD8A,0.138451694239836,0,HLA-B_CD8A,HLA-B - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-C,CD8A,0.1045958544237,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-C,CD8A,0.10164159605538,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-C,CD8A,0.101932912422504,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-C,CD8A,0.106306597036132,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-C,CD8A,0.133946818549066,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-C,CD8A,0.130284179336665,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-C,CD8A,0.13064565007146,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-C,CD8A,0.136064668987161,0,HLA-C_CD8A,HLA-C - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-E,CD8A,0.102838349413466,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-E,CD8A,0.10059499100595,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-E,CD8A,0.100693087116031,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-E,CD8A,0.104061999269756,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-E,CD8A,0.131768711432813,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-E,CD8A,0.128984987240106,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-E,CD8A,0.12910679404903,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-E,CD8A,0.133285456153507,0,HLA-E_CD8A,HLA-E - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-F,CD8A,0.0833229096416824,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-F,CD8A,0.0723810016890629,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-F,CD8A,0.0502420273408821,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-F,CD8A,0.0624715307742659,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-F,CD8A,0.107420557057498,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-F,CD8A,0.0936374107316267,0,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-F,CD8A,0.0654555731204309,0.03,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-F,CD8A,0.0810721289092832,0.02,HLA-F_CD8A,HLA-F - CD8A,MHC-I,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-C,KIR2DL3,0.0241911833665332,0,HLA-C_KIR2DL3,HLA-C - KIR2DL3,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-C,KIR2DL3,0.0234484436331026,0,HLA-C_KIR2DL3,HLA-C - KIR2DL3,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-C,KIR2DL3,0.0235215173719278,0,HLA-C_KIR2DL3,HLA-C - KIR2DL3,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-C,KIR2DL3,0.0246230118327935,0,HLA-C_KIR2DL3,HLA-C - KIR2DL3,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-E,KLRC1,0.0805927467213738,0,HLA-E_KLRC1,HLA-E - KLRC1,MHC-I,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-E,KLRC1,0.0787920444948604,0,HLA-E_KLRC1,HLA-E - KLRC1,MHC-I,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-E,KLRC1,0.0788707437177877,0,HLA-E_KLRC1,HLA-E - KLRC1,MHC-I,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-E,KLRC1,0.0815757690879736,0,HLA-E_KLRC1,HLA-E - KLRC1,MHC-I,Cell-Cell Contact,PMID: 24223577,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-F,LILRB1,0.36357056578638,0,HLA-F_LILRB1,HLA-F - LILRB1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-F,LILRB1,0.329036592662908,0,HLA-F_LILRB1,HLA-F - LILRB1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,mono|other,HLA-F,LILRB1,0.249510677193484,0,HLA-F_LILRB1,HLA-F - LILRB1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,mono|other,HLA-F,LILRB1,0.295170123728462,0,HLA-F_LILRB1,HLA-F - LILRB1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-E,KLRK1,0.480094908011731,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-E,KLRK1,0.473969624612305,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-E,KLRK1,0.474239837267014,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-E,KLRK1,0.483388842746301,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-E,KLRK1,0.440493624867217,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-E,KLRK1,0.434451386789608,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-E,KLRK1,0.434717688577346,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-E,KLRK1,0.443747759443311,0,HLA-E_KLRK1,HLA-E - KLRK1,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,HLA-E,CD94:NKG2A,0.231226812558847,0,HLA-E_CD94:NKG2A,HLA-E - CD94:NKG2A,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,HLA-E,CD94:NKG2A,0.226891033263408,0,HLA-E_CD94:NKG2A,HLA-E - CD94:NKG2A,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,HLA-E,CD94:NKG2A,0.227081193060771,0,HLA-E_CD94:NKG2A,HLA-E - CD94:NKG2A,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,HLA-E,CD94:NKG2A,0.233580392251808,0,HLA-E_CD94:NKG2A,HLA-E - CD94:NKG2A,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,HLA-E,CD94:NKG2E,0.130330624879079,0,HLA-E_CD94:NKG2E,HLA-E - CD94:NKG2E,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+memory_b|other,nkt|other,HLA-E,CD94:NKG2E,0.127572817493231,0,HLA-E_CD94:NKG2E,HLA-E - CD94:NKG2E,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+mono|other,nkt|other,HLA-E,CD94:NKG2E,0.127693486228491,0,HLA-E_CD94:NKG2E,HLA-E - CD94:NKG2E,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+nkt|other,nkt|other,HLA-E,CD94:NKG2E,0.131833329753191,0,HLA-E_CD94:NKG2E,HLA-E - CD94:NKG2E,MHC-I,Cell-Cell Contact,PMID: 28484462,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-DPA1,CD4,0.00404282540978296,0,HLA-DPA1_CD4,HLA-DPA1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DPA1,CD4,0.0461443786094561,0,HLA-DPA1_CD4,HLA-DPA1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DPA1,CD4,0.0174496810044493,0,HLA-DPA1_CD4,HLA-DPA1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-DPB1,CD4,0.0143657593714756,0,HLA-DPB1_CD4,HLA-DPB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DPB1,CD4,0.0509902669295203,0,HLA-DPB1_CD4,HLA-DPB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DPB1,CD4,0.0252856786869586,0,HLA-DPB1_CD4,HLA-DPB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,mono|other,HLA-DPB1,CD4,0.0128526340555378,0,HLA-DPB1_CD4,HLA-DPB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DQA1,CD4,0.0285847174251799,0,HLA-DQA1_CD4,HLA-DQA1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DQA1,CD4,0.00186592393484442,0,HLA-DQA1_CD4,HLA-DQA1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DMA,CD4,0.0259158753468116,0,HLA-DMA_CD4,HLA-DMA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DMA,CD4,0.00810419310426233,0,HLA-DMA_CD4,HLA-DMA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DMB,CD4,0.0283548382882682,0,HLA-DMB_CD4,HLA-DMB - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DMB,CD4,0.0163045704233402,0,HLA-DMB_CD4,HLA-DMB - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DOA,CD4,0.011838476911681,0,HLA-DOA_CD4,HLA-DOA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DOB,CD4,0.0102985880480836,0,HLA-DOB_CD4,HLA-DOB - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-DQB1,CD4,0.00232066767870431,0,HLA-DQB1_CD4,HLA-DQB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DQB1,CD4,0.0496478904678101,0,HLA-DQB1_CD4,HLA-DQB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DQB1,CD4,0.030873703670722,0,HLA-DQB1_CD4,HLA-DQB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-DRA,CD4,0.000618200332192762,0,HLA-DRA_CD4,HLA-DRA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DRA,CD4,0.0524789898653265,0,HLA-DRA_CD4,HLA-DRA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DRA,CD4,0.0407885749234561,0,HLA-DRA_CD4,HLA-DRA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,mono|other,HLA-DRA,CD4,0.00122884470751333,0,HLA-DRA_CD4,HLA-DRA - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,HLA-DRB1,CD4,0.00946818439383865,0,HLA-DRB1_CD4,HLA-DRB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DRB1,CD4,0.0448105847608005,0,HLA-DRB1_CD4,HLA-DRB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DRB1,CD4,0.0354478389896674,0,HLA-DRB1_CD4,HLA-DRB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+nkt|other,mono|other,HLA-DRB1,CD4,0.00906765179899852,0,HLA-DRB1_CD4,HLA-DRB1 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+memory_b|other,mono|other,HLA-DRB5,CD4,0.0397342958170426,0,HLA-DRB5_CD4,HLA-DRB5 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,HLA-DRB5,CD4,0.0266312040257245,0,HLA-DRB5_CD4,HLA-DRB5 - CD4,MHC-II,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,NCAM1,NCAM1,0.0130231387587646,0,NCAM1_NCAM1,NCAM1 - NCAM1,NCAM,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+mono|other,mono|other,PECAM1,PECAM1,0.318509097520106,0,PECAM1_PECAM1,PECAM1 - PECAM1,PECAM1,Cell-Cell Contact,KEGG: hsa04514,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,SELPLG,SELL,0.195491471495934,0,SELPLG_SELL,SELPLG - SELL,SELPLG,Cell-Cell Contact,"PMC2431087; PMID:  8892633,PMID:  8896607",CIMA_H286,unweighted
+mono|other,memory_b|other,SELPLG,SELL,0.1894402450639,0,SELPLG_SELL,SELPLG - SELL,SELPLG,Cell-Cell Contact,"PMC2431087; PMID:  8892633,PMID:  8896607",CIMA_H286,unweighted
+nkt|other,memory_b|other,SELPLG,SELL,0.13032596001704,0,SELPLG_SELL,SELPLG - SELL,SELPLG,Cell-Cell Contact,"PMC2431087; PMID:  8892633,PMID:  8896607",CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,SELPLG,SELL,0.116459049085443,0,SELPLG_SELL,SELPLG - SELL,SELPLG,Cell-Cell Contact,"PMC2431087; PMID:  8892633,PMID:  8896607",CIMA_H286,unweighted
+mono|other,mono|other,SELPLG,SELL,0.112512057022594,0,SELPLG_SELL,SELPLG - SELL,SELPLG,Cell-Cell Contact,"PMC2431087; PMID:  8892633,PMID:  8896607",CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,SEMA4D,PLXNB2,0.0257681947896282,0,SEMA4D_PLXNB2,SEMA4D - PLXNB2,SEMA4,Cell-Cell Contact,PMID: 27533782,CIMA_H286,unweighted
+memory_b|other,mono|other,SEMA4D,PLXNB2,0.00454581203670383,0,SEMA4D_PLXNB2,SEMA4D - PLXNB2,SEMA4,Cell-Cell Contact,PMID: 27533782,CIMA_H286,unweighted
+mono|other,mono|other,SEMA4D,PLXNB2,0.0150192477250522,0,SEMA4D_PLXNB2,SEMA4D - PLXNB2,SEMA4,Cell-Cell Contact,PMID: 27533782,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,SEMA4D,CD72,0.000874014053018431,0,SEMA4D_CD72,SEMA4D - CD72,SEMA4,Cell-Cell Contact,PMID: 22325954,CIMA_H286,unweighted
+memory_b|other,memory_b|other,SEMA4D,CD72,0.000151008390607857,0,SEMA4D_CD72,SEMA4D - CD72,SEMA4,Cell-Cell Contact,PMID: 22325954,CIMA_H286,unweighted
+mono|other,memory_b|other,SEMA4D,CD72,0.000504055018433813,0,SEMA4D_CD72,SEMA4D - CD72,SEMA4,Cell-Cell Contact,PMID: 22325954,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,CD55,ADGRE5,0.0884788748454628,0,CD55_ADGRE5,CD55 - ADGRE5,ADGRE,Cell-Cell Contact,PMID: 31462748,CIMA_H286,unweighted
+memory_b|other,mono|other,CD55,ADGRE5,0.0794833656589063,0,CD55_ADGRE5,CD55 - ADGRE5,ADGRE,Cell-Cell Contact,PMID: 31462748,CIMA_H286,unweighted
+mono|other,mono|other,CD55,ADGRE5,0.140676494233758,0,CD55_ADGRE5,CD55 - ADGRE5,ADGRE,Cell-Cell Contact,PMID: 31462748,CIMA_H286,unweighted
+mono|other,cd56_dim_nk|other,APP,SORL1,0.00598080849462379,0,APP_SORL1,APP - SORL1,APP,Cell-Cell Contact,PMID: 24523320,CIMA_H286,unweighted
+mono|other,memory_b|other,APP,SORL1,8.07477050041118e-05,0,APP_SORL1,APP - SORL1,APP,Cell-Cell Contact,PMID: 24523320,CIMA_H286,unweighted
+mono|other,mono|other,APP,SORL1,0.0017542729837088,0,APP_SORL1,APP - SORL1,APP,Cell-Cell Contact,PMID: 24523320,CIMA_H286,unweighted
+mono|other,nkt|other,APP,SORL1,0.00345844838775323,0,APP_SORL1,APP - SORL1,APP,Cell-Cell Contact,PMID: 24523320,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CD160,TNFRSF14,0.00945759481473975,0,CD160_TNFRSF14,CD160 - TNFRSF14,CD160,Cell-Cell Contact,PMID:21959263;PMID:18193050,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,CD160,TNFRSF14,0.033361261993834,0,CD160_TNFRSF14,CD160 - TNFRSF14,CD160,Cell-Cell Contact,PMID:21959263;PMID:18193050,CIMA_H286,unweighted
+cd56_dim_nk|other,mono|other,CD160,TNFRSF14,0.0585869160620623,0,CD160_TNFRSF14,CD160 - TNFRSF14,CD160,Cell-Cell Contact,PMID:21959263;PMID:18193050,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CD160,TNFRSF14,0.0550385413749207,0,CD160_TNFRSF14,CD160 - TNFRSF14,CD160,Cell-Cell Contact,PMID:21959263;PMID:18193050,CIMA_H286,unweighted
+cd56_dim_nk|other,cd56_dim_nk|other,CD99,PILRB,0.112844942759952,0,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
+memory_b|other,cd56_dim_nk|other,CD99,PILRB,0.0611985510352594,0,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
+nkt|other,cd56_dim_nk|other,CD99,PILRB,0.0879374157281373,0,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
+cd56_dim_nk|other,memory_b|other,CD99,PILRB,0.0595642432653349,0,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
+nkt|other,memory_b|other,CD99,PILRB,0.0458097539192257,0.02,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
+cd56_dim_nk|other,nkt|other,CD99,PILRB,0.0772525127682777,0.03,CD99_PILRB,Cd99 - Pilrb,CD99,Cell-Cell Contact,uniprot;PMID:18234675,CIMA_H286,unweighted
