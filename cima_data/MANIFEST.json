@@ -1,0 +1,144 @@
+{
+ "tables": [
+  {
+   "filename": "tpm414_pca_cumvar.csv",
+   "version_id": "442e58f9-3514-4002-b2e0-c6d50c29bf1c",
+   "bytes": 50090
+  },
+  {
+   "filename": "tpm414_kmeans_k_selection.csv",
+   "version_id": "7ea45ade-826a-48c3-842e-2e2d09e32776",
+   "bytes": 2071
+  },
+  {
+   "filename": "tpm414_metric_K_silhouette.csv",
+   "version_id": "88091083-27a5-4e5a-b322-ef81820926d0",
+   "bytes": 2144
+  },
+  {
+   "filename": "tpm414_assignments.csv",
+   "version_id": "4690458c-230a-440c-99ef-b13eef9613e9",
+   "bytes": 676827
+  },
+  {
+   "filename": "tpm414_age_enrichment.csv",
+   "version_id": "c28cc873-cdd9-43b7-affb-52af638ac8df",
+   "bytes": 3160
+  },
+  {
+   "filename": "tpm414_depletion_test.csv",
+   "version_id": "b4e22c49-a828-4e2e-b633-aee92c1549d2",
+   "bytes": 1934
+  },
+  {
+   "filename": "tpm414_age_enrichment_K_sweep.csv",
+   "version_id": "1a51b5a6-6b99-4f11-9d6d-0c583593f19c",
+   "bytes": 639
+  },
+  {
+   "filename": "tpm414_age_enrichment_experiments.csv",
+   "version_id": "513a7fdf-499c-4489-b2be-43868f7e09d8",
+   "bytes": 5580
+  },
+  {
+   "filename": "tpm414_celltype_composition_3way.csv",
+   "version_id": "772f25f7-dbd8-45e7-b19c-5afd74474969",
+   "bytes": 6665
+  },
+  {
+   "filename": "tpm414_celltype_composition.csv",
+   "version_id": "6ea78bd3-189d-40fb-93f6-a7f3449f8781",
+   "bytes": 10259
+  },
+  {
+   "filename": "tpm414_donor_ages_by_cluster.csv",
+   "version_id": "5315223b-bcaa-4bba-9534-9610122ad309",
+   "bytes": 63857
+  },
+  {
+   "filename": "tpm414_differential_tfs.csv",
+   "version_id": "35930ad0-24e6-4646-bf78-9a780e694ee1",
+   "bytes": 1995864
+  },
+  {
+   "filename": "tpm414_signatures_top10.csv",
+   "version_id": "aa20f656-ec1a-46fa-9ebc-a9f662fbd30f",
+   "bytes": 12850
+  },
+  {
+   "filename": "tpm414_cluster_signatures_full.csv",
+   "version_id": "4ba38738-87b9-42b0-b48a-e63acb0e9f8b",
+   "bytes": 1663060
+  },
+  {
+   "filename": "tpm414_cluster_means.csv",
+   "version_id": "078e2392-d1f1-494b-ad26-2713581148d3",
+   "bytes": 362945
+  },
+  {
+   "filename": "tpm414_celltype_means.csv",
+   "version_id": "9c07b630-1712-40fc-a03a-8d891d888b5b",
+   "bytes": 490692
+  },
+  {
+   "filename": "tpm414_wilcoxon_c2_vs_c9c1_differential_tfs.csv",
+   "version_id": "d9131817-6a1c-48ee-bbd8-f828857a28bb",
+   "bytes": 143180
+  },
+  {
+   "filename": "tpm414_cluster_sets_bydir.csv",
+   "version_id": "5464cdba-2ea0-4eee-a567-d4df20f3983c",
+   "bytes": 13518
+  },
+  {
+   "filename": "tpm414_reactomepa_pooled.csv",
+   "version_id": "9153dd3d-26c3-42e8-b5e5-f211ace16e22",
+   "bytes": 36022
+  },
+  {
+   "filename": "tpm414_reactomepa_bydirection.csv",
+   "version_id": "a3fb9d93-ccf3-47dc-b6fc-c68c7217c1b9",
+   "bytes": 58697
+  },
+  {
+   "filename": "tpm414_model_vs_differential_overlap.csv",
+   "version_id": "45d05b82-2d2a-429e-b077-059c8df1a6e8",
+   "bytes": 2581
+  },
+  {
+   "filename": "tpm414_model_overlap_factors.csv",
+   "version_id": "9979fbf3-2832-45fb-9778-1d3e7d75fcec",
+   "bytes": 1519
+  },
+  {
+   "filename": "tpm414_overlap_factor_cluster_profiles.csv",
+   "version_id": "220d48ad-59bc-4351-b22b-0cb267956793",
+   "bytes": 3012
+  },
+  {
+   "filename": "tpm414_overlap_factor_celltype_delta.csv",
+   "version_id": "e38d7c66-7b10-4066-b6ba-2b3ebae6c15d",
+   "bytes": 2633
+  },
+  {
+   "filename": "tpm414_overlap_factor_percelltype.csv",
+   "version_id": "16d8b2a8-e9c1-4430-b94e-6ddb6b985f7a",
+   "bytes": 847
+  },
+  {
+   "filename": "tpm414_crosswalk.csv",
+   "version_id": "8c3e3de2-0147-4c64-aef7-7fd8ebaa2023",
+   "bytes": 744
+  },
+  {
+   "filename": "tf_permutation_importance_direct.csv",
+   "version_id": "2a7e579d-d2f8-4f2b-bf0c-ea96471e9962",
+   "bytes": 37995
+  },
+  {
+   "filename": "younger_aged.txt",
+   "version_id": "179175bc-e1da-4c20-87fd-4fb032285e8d",
+   "bytes": 321
+  }
+ ]
+}
