@@ -1,0 +1,8 @@
+celltype,n_aged_comm,n_other,n_expressed,n_diff_unfiltered,n_diff,n_up,n_down
+cd4_ctl,23,262,658,556,105,43,62
+cd8_memory,240,1241,676,528,100,48,52
+cd8_ctl,286,693,675,504,80,27,53
+mait,253,367,654,505,50,9,41
+gdt,204,714,670,498,68,23,45
+nkt,269,610,668,477,46,13,33
+cd56_dim_nk,348,377,687,457,40,9,31

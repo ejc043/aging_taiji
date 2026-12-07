@@ -1,0 +1,351 @@
+tf,celltype,block,z,differential
+AC023509.3,cd4_ctl,aged communities,-0.821355298795171,TRUE
+AC023509.3,cd4_ctl,all other communities,1.18673781688783,TRUE
+AC023509.3,cd56_dim_nk,aged communities,-1.08627654513492,TRUE
+AC023509.3,cd56_dim_nk,all other communities,0.700053475336939,TRUE
+AC023509.3,cd8_ctl,aged communities,-0.97440137941466,TRUE
+AC023509.3,cd8_ctl,all other communities,0.956489025465366,TRUE
+AC023509.3,cd8_memory,aged communities,-0.86476053261989,TRUE
+AC023509.3,cd8_memory,all other communities,1.01764112198825,TRUE
+AC023509.3,gdt,aged communities,-0.96397213707757,TRUE
+AC023509.3,gdt,all other communities,0.946610855141627,TRUE
+AC023509.3,mait,aged communities,-0.976278416750885,TRUE
+AC023509.3,mait,all other communities,0.972273113445183,TRUE
+AC023509.3,nkt,aged communities,-1.01363760744696,TRUE
+AC023509.3,nkt,all other communities,0.920876508974862,TRUE
+ARNTL,cd4_ctl,aged communities,-0.954442308452989,TRUE
+ARNTL,cd4_ctl,all other communities,1.08598266512169,TRUE
+ARNTL,cd56_dim_nk,aged communities,-1.05547522130841,TRUE
+ARNTL,cd56_dim_nk,all other communities,0.76004271625674,TRUE
+ARNTL,cd8_ctl,aged communities,-0.93908985670567,TRUE
+ARNTL,cd8_ctl,all other communities,0.911674625222851,TRUE
+ARNTL,cd8_memory,aged communities,-0.84521237221948,TRUE
+ARNTL,cd8_memory,all other communities,1.02617645562472,TRUE
+ARNTL,gdt,aged communities,-0.948347220909413,TRUE
+ARNTL,gdt,all other communities,0.922680965517839,TRUE
+ARNTL,mait,aged communities,-0.964691450047266,TRUE
+ARNTL,mait,all other communities,1.05506398345393,TRUE
+ARNTL,nkt,aged communities,-1.01246224231254,TRUE
+ARNTL,nkt,all other communities,0.958099260757993,TRUE
+ASCL2,cd4_ctl,aged communities,0.455717220284974,FALSE
+ASCL2,cd4_ctl,all other communities,0.0566333192907711,FALSE
+ASCL2,cd56_dim_nk,aged communities,0.806195953239664,FALSE
+ASCL2,cd56_dim_nk,all other communities,0.426737201893683,FALSE
+ASCL2,cd8_ctl,aged communities,1.16084008314221,TRUE
+ASCL2,cd8_ctl,all other communities,-0.00162113096358505,TRUE
+ASCL2,cd8_memory,aged communities,-0.924008835755405,TRUE
+ASCL2,cd8_memory,all other communities,-1.75335645385256,TRUE
+ASCL2,gdt,aged communities,0.115609370103022,FALSE
+ASCL2,gdt,all other communities,-0.299751293592493,FALSE
+ASCL2,mait,aged communities,-1.00462364023901,FALSE
+ASCL2,mait,all other communities,-1.52648211541009,FALSE
+ASCL2,nkt,aged communities,1.5118939741511,FALSE
+ASCL2,nkt,all other communities,0.976216347707716,FALSE
+BATF,cd4_ctl,aged communities,1.17590553287737,TRUE
+BATF,cd4_ctl,all other communities,-0.309152716934145,TRUE
+BATF,cd56_dim_nk,aged communities,0.719444622045214,FALSE
+BATF,cd56_dim_nk,all other communities,0.0370719400014636,FALSE
+BATF,cd8_ctl,aged communities,1.65366618211791,TRUE
+BATF,cd8_ctl,all other communities,-0.118775420827195,TRUE
+BATF,cd8_memory,aged communities,0.444831365521711,TRUE
+BATF,cd8_memory,all other communities,-1.40798564058439,TRUE
+BATF,gdt,aged communities,-0.669760994636913,FALSE
+BATF,gdt,all other communities,-1.46563811508501,FALSE
+BATF,mait,aged communities,-0.357986403382336,FALSE
+BATF,mait,all other communities,-1.25791605407554,FALSE
+BATF,nkt,aged communities,1.30515251756804,TRUE
+BATF,nkt,all other communities,0.251143185393826,TRUE
+CENPBD1,cd4_ctl,aged communities,-0.804973423903616,TRUE
+CENPBD1,cd4_ctl,all other communities,1.19112945509611,TRUE
+CENPBD1,cd56_dim_nk,aged communities,-1.13346955933765,TRUE
+CENPBD1,cd56_dim_nk,all other communities,0.799550502530101,TRUE
+CENPBD1,cd8_ctl,aged communities,-1.04087076815619,TRUE
+CENPBD1,cd8_ctl,all other communities,0.941819482864383,TRUE
+CENPBD1,cd8_memory,aged communities,-0.916502867428238,TRUE
+CENPBD1,cd8_memory,all other communities,1.03726895484955,TRUE
+CENPBD1,gdt,aged communities,-0.877734106810029,TRUE
+CENPBD1,gdt,all other communities,0.957639980263706,TRUE
+CENPBD1,mait,aged communities,-0.918220219626211,TRUE
+CENPBD1,mait,all other communities,0.917195978296787,TRUE
+CENPBD1,nkt,aged communities,-1.00896871926998,TRUE
+CENPBD1,nkt,all other communities,0.856135310631255,TRUE
+CXXC5,cd4_ctl,aged communities,-1.96593288480467,TRUE
+CXXC5,cd4_ctl,all other communities,-1.06480999336785,TRUE
+CXXC5,cd56_dim_nk,aged communities,1.7714865392711,FALSE
+CXXC5,cd56_dim_nk,all other communities,1.19365790722258,FALSE
+CXXC5,cd8_ctl,aged communities,-0.803829153728119,FALSE
+CXXC5,cd8_ctl,all other communities,-0.71200505533777,FALSE
+CXXC5,cd8_memory,aged communities,-0.253990797781897,FALSE
+CXXC5,cd8_memory,all other communities,-0.679771759420275,FALSE
+CXXC5,gdt,aged communities,0.419559158891077,FALSE
+CXXC5,gdt,all other communities,-0.0811508422015668,FALSE
+CXXC5,mait,aged communities,1.0638314689491,TRUE
+CXXC5,mait,all other communities,0.298887086861385,TRUE
+CXXC5,nkt,aged communities,0.515594015879606,FALSE
+CXXC5,nkt,all other communities,0.298474309567322,FALSE
+DPF3,cd4_ctl,aged communities,-0.856600031383775,TRUE
+DPF3,cd4_ctl,all other communities,1.27549413540261,TRUE
+DPF3,cd56_dim_nk,aged communities,-1.12192430874157,TRUE
+DPF3,cd56_dim_nk,all other communities,0.476489549369328,TRUE
+DPF3,cd8_ctl,aged communities,-0.867784640487895,TRUE
+DPF3,cd8_ctl,all other communities,0.956323977194165,TRUE
+DPF3,cd8_memory,aged communities,-1.0369491874275,TRUE
+DPF3,cd8_memory,all other communities,1.15329316399669,TRUE
+DPF3,gdt,aged communities,-0.812417556335621,TRUE
+DPF3,gdt,all other communities,1.0210131026271,TRUE
+DPF3,mait,aged communities,-1.12009054970949,FALSE
+DPF3,mait,all other communities,0.925439298443147,FALSE
+DPF3,nkt,aged communities,-0.792095629167072,TRUE
+DPF3,nkt,all other communities,0.799808676219886,TRUE
+EOMES,cd4_ctl,aged communities,-0.0335380466986722,FALSE
+EOMES,cd4_ctl,all other communities,-1.36236164205232,FALSE
+EOMES,cd56_dim_nk,aged communities,0.815242814272567,FALSE
+EOMES,cd56_dim_nk,all other communities,-0.157974558313876,FALSE
+EOMES,cd8_ctl,aged communities,0.883594892713752,FALSE
+EOMES,cd8_ctl,all other communities,-0.283729312592226,FALSE
+EOMES,cd8_memory,aged communities,1.50659957535754,TRUE
+EOMES,cd8_memory,all other communities,-1.43333567093476,TRUE
+EOMES,gdt,aged communities,-0.463036784373027,FALSE
+EOMES,gdt,all other communities,-1.31009711522482,FALSE
+EOMES,mait,aged communities,0.665914173340045,FALSE
+EOMES,mait,all other communities,-0.71897411801685,FALSE
+EOMES,nkt,aged communities,1.48776763004812,FALSE
+EOMES,nkt,all other communities,0.403928162474518,FALSE
+IRF2,cd4_ctl,aged communities,0.606488569690479,TRUE
+IRF2,cd4_ctl,all other communities,-1.30349066641361,TRUE
+IRF2,cd56_dim_nk,aged communities,1.40788800274661,TRUE
+IRF2,cd56_dim_nk,all other communities,-0.189508091559139,TRUE
+IRF2,cd8_ctl,aged communities,1.11345521814484,TRUE
+IRF2,cd8_ctl,all other communities,-0.887987037984546,TRUE
+IRF2,cd8_memory,aged communities,0.916376211770696,TRUE
+IRF2,cd8_memory,all other communities,-1.14926486615548,TRUE
+IRF2,gdt,aged communities,0.251357460250867,TRUE
+IRF2,gdt,all other communities,-1.19411866057223,TRUE
+IRF2,mait,aged communities,0.257074970999844,FALSE
+IRF2,mait,all other communities,-1.04848872732504,FALSE
+IRF2,nkt,aged communities,1.42471961704234,TRUE
+IRF2,nkt,all other communities,-0.204502000635636,TRUE
+IRF5,cd4_ctl,aged communities,1.14789005377495,TRUE
+IRF5,cd4_ctl,all other communities,-0.0677443914711346,TRUE
+IRF5,cd56_dim_nk,aged communities,1.41244157154201,FALSE
+IRF5,cd56_dim_nk,all other communities,0.420825983280094,FALSE
+IRF5,cd8_ctl,aged communities,0.28929144909981,TRUE
+IRF5,cd8_ctl,all other communities,-0.792773416983256,TRUE
+IRF5,cd8_memory,aged communities,-0.169906655126795,TRUE
+IRF5,cd8_memory,all other communities,-1.37978380038121,TRUE
+IRF5,gdt,aged communities,-0.945310762959047,FALSE
+IRF5,gdt,all other communities,-1.73114058930645,FALSE
+IRF5,mait,aged communities,0.386228618086391,FALSE
+IRF5,mait,all other communities,-0.365413363177587,FALSE
+IRF5,nkt,aged communities,1.63116230063003,TRUE
+IRF5,nkt,all other communities,0.164233002992205,TRUE
+IRF7,cd4_ctl,aged communities,0.198096925692153,TRUE
+IRF7,cd4_ctl,all other communities,-1.38388184483616,TRUE
+IRF7,cd56_dim_nk,aged communities,1.75418268142948,TRUE
+IRF7,cd56_dim_nk,all other communities,0.344999919594035,TRUE
+IRF7,cd8_ctl,aged communities,0.981831056500842,TRUE
+IRF7,cd8_ctl,all other communities,-0.6775055271233,TRUE
+IRF7,cd8_memory,aged communities,0.743508082951775,TRUE
+IRF7,cd8_memory,all other communities,-1.02182293037145,TRUE
+IRF7,gdt,aged communities,0.21587461882339,TRUE
+IRF7,gdt,all other communities,-1.27302538987621,TRUE
+IRF7,mait,aged communities,0.143289773702428,FALSE
+IRF7,mait,all other communities,-1.10703036900364,FALSE
+IRF7,nkt,aged communities,1.3566667601349,TRUE
+IRF7,nkt,all other communities,-0.275183757618248,TRUE
+IRF8,cd4_ctl,aged communities,-0.428519938225964,FALSE
+IRF8,cd4_ctl,all other communities,-1.1356648777418,FALSE
+IRF8,cd56_dim_nk,aged communities,2.14521113816582,TRUE
+IRF8,cd56_dim_nk,all other communities,0.922796010872791,TRUE
+IRF8,cd8_ctl,aged communities,0.487793300530014,TRUE
+IRF8,cd8_ctl,all other communities,-0.748849914079304,TRUE
+IRF8,cd8_memory,aged communities,0.355885216392184,TRUE
+IRF8,cd8_memory,all other communities,-0.997862531459513,TRUE
+IRF8,gdt,aged communities,0.0952335804635971,TRUE
+IRF8,gdt,all other communities,-1.0917969817366,TRUE
+IRF8,mait,aged communities,0.115719556991011,TRUE
+IRF8,mait,all other communities,-1.05691216235587,TRUE
+IRF8,nkt,aged communities,1.349205705613,TRUE
+IRF8,nkt,all other communities,-0.0122381034293731,TRUE
+IRF9,cd4_ctl,aged communities,0.523103045750404,TRUE
+IRF9,cd4_ctl,all other communities,-1.19780283785747,TRUE
+IRF9,cd56_dim_nk,aged communities,1.57141681792308,TRUE
+IRF9,cd56_dim_nk,all other communities,0.434818985644566,TRUE
+IRF9,cd8_ctl,aged communities,1.15615178035403,TRUE
+IRF9,cd8_ctl,all other communities,-0.557213415068193,TRUE
+IRF9,cd8_memory,aged communities,0.772164799474854,TRUE
+IRF9,cd8_memory,all other communities,-1.13935427897891,TRUE
+IRF9,gdt,aged communities,0.237037993214263,TRUE
+IRF9,gdt,all other communities,-1.26043962069121,TRUE
+IRF9,mait,aged communities,-0.12968947580276,TRUE
+IRF9,mait,all other communities,-1.32869176579715,TRUE
+IRF9,nkt,aged communities,1.24751205783453,TRUE
+IRF9,nkt,all other communities,-0.329014086000023,TRUE
+MSC,cd4_ctl,aged communities,1.1958116358175,FALSE
+MSC,cd4_ctl,all other communities,0.692502115892651,FALSE
+MSC,cd56_dim_nk,aged communities,-1.90211096156562,FALSE
+MSC,cd56_dim_nk,all other communities,-1.31754855540004,FALSE
+MSC,cd8_ctl,aged communities,1.56531462364719,TRUE
+MSC,cd8_ctl,all other communities,0.507799128914411,TRUE
+MSC,cd8_memory,aged communities,1.22520163825539,TRUE
+MSC,cd8_memory,all other communities,-0.382608337242401,TRUE
+MSC,gdt,aged communities,-0.617654734143181,FALSE
+MSC,gdt,all other communities,-0.824804187305409,FALSE
+MSC,mait,aged communities,0.0344514772382149,FALSE
+MSC,mait,all other communities,-0.309008166563727,FALSE
+MSC,nkt,aged communities,0.393180469927161,FALSE
+MSC,nkt,all other communities,-0.260526147472151,FALSE
+OLIG1,cd4_ctl,aged communities,-0.792393039856215,TRUE
+OLIG1,cd4_ctl,all other communities,1.34324008006401,TRUE
+OLIG1,cd56_dim_nk,aged communities,-0.80192336870478,TRUE
+OLIG1,cd56_dim_nk,all other communities,0.702037155458318,TRUE
+OLIG1,cd8_ctl,aged communities,-0.911239115657493,TRUE
+OLIG1,cd8_ctl,all other communities,0.980633878613595,TRUE
+OLIG1,cd8_memory,aged communities,-1.20005218963177,TRUE
+OLIG1,cd8_memory,all other communities,1.01144548347145,TRUE
+OLIG1,gdt,aged communities,-1.0524207464968,TRUE
+OLIG1,gdt,all other communities,0.969758273566133,TRUE
+OLIG1,mait,aged communities,-1.08550159609197,FALSE
+OLIG1,mait,all other communities,0.705867700203707,FALSE
+OLIG1,nkt,aged communities,-0.784323386133759,TRUE
+OLIG1,nkt,all other communities,0.914870871195592,TRUE
+THRA,cd4_ctl,aged communities,0.420927829413783,TRUE
+THRA,cd4_ctl,all other communities,-1.63788468102865,TRUE
+THRA,cd56_dim_nk,aged communities,0.959830534646126,FALSE
+THRA,cd56_dim_nk,all other communities,-0.518033246586887,FALSE
+THRA,cd8_ctl,aged communities,1.07633770043594,TRUE
+THRA,cd8_ctl,all other communities,-0.895660561020261,TRUE
+THRA,cd8_memory,aged communities,0.382855189259266,FALSE
+THRA,cd8_memory,all other communities,-1.16112120375374,FALSE
+THRA,gdt,aged communities,1.10124593695287,TRUE
+THRA,gdt,all other communities,-0.786674022336036,TRUE
+THRA,mait,aged communities,1.36646349748997,TRUE
+THRA,mait,all other communities,-0.543684845216659,TRUE
+THRA,nkt,aged communities,0.975868147507257,FALSE
+THRA,nkt,all other communities,-0.740470275762988,FALSE
+TIGD6,cd4_ctl,aged communities,-0.847004667749764,TRUE
+TIGD6,cd4_ctl,all other communities,1.30126033261099,TRUE
+TIGD6,cd56_dim_nk,aged communities,-0.942059488603017,TRUE
+TIGD6,cd56_dim_nk,all other communities,0.799685961622314,TRUE
+TIGD6,cd8_ctl,aged communities,-1.06889652562627,TRUE
+TIGD6,cd8_ctl,all other communities,0.940241617475973,TRUE
+TIGD6,cd8_memory,aged communities,-0.971989506470076,TRUE
+TIGD6,cd8_memory,all other communities,1.09375672735297,TRUE
+TIGD6,gdt,aged communities,-0.918700524987895,TRUE
+TIGD6,gdt,all other communities,0.983063591697607,TRUE
+TIGD6,mait,aged communities,-1.03108041715076,TRUE
+TIGD6,mait,all other communities,0.807859878384417,TRUE
+TIGD6,nkt,aged communities,-0.897023088553168,TRUE
+TIGD6,nkt,all other communities,0.750886109996667,TRUE
+ZFHX3,cd4_ctl,aged communities,-0.022255047564895,TRUE
+ZFHX3,cd4_ctl,all other communities,1.32483233882426,TRUE
+ZFHX3,cd56_dim_nk,aged communities,0.212242816141728,FALSE
+ZFHX3,cd56_dim_nk,all other communities,0.776327310797367,FALSE
+ZFHX3,cd8_ctl,aged communities,-0.850637737698344,TRUE
+ZFHX3,cd8_ctl,all other communities,0.841791371901021,TRUE
+ZFHX3,cd8_memory,aged communities,-1.22695572136388,TRUE
+ZFHX3,cd8_memory,all other communities,0.903096168770408,TRUE
+ZFHX3,gdt,aged communities,-1.54442579353436,TRUE
+ZFHX3,gdt,all other communities,0.760146592683969,TRUE
+ZFHX3,mait,aged communities,-1.41015519676539,TRUE
+ZFHX3,mait,all other communities,0.610236371813746,TRUE
+ZFHX3,nkt,aged communities,-1.03840415255619,TRUE
+ZFHX3,nkt,all other communities,0.664160678550552,TRUE
+ZFP28,cd4_ctl,aged communities,-2.10472573063567,TRUE
+ZFP28,cd4_ctl,all other communities,-0.725600294359237,TRUE
+ZFP28,cd56_dim_nk,aged communities,1.85333586252618,TRUE
+ZFP28,cd56_dim_nk,all other communities,0.552276745539927,TRUE
+ZFP28,cd8_ctl,aged communities,-0.492378948265026,FALSE
+ZFP28,cd8_ctl,all other communities,-0.346669944722318,FALSE
+ZFP28,cd8_memory,aged communities,0.731755795919219,FALSE
+ZFP28,cd8_memory,all other communities,0.332260522237821,FALSE
+ZFP28,gdt,aged communities,-0.334411255696983,FALSE
+ZFP28,gdt,all other communities,-0.721981277271487,FALSE
+ZFP28,mait,aged communities,1.38315016674909,FALSE
+ZFP28,mait,all other communities,0.631207799766343,FALSE
+ZFP28,nkt,aged communities,-0.201309515628618,FALSE
+ZFP28,nkt,all other communities,-0.556909926159254,FALSE
+ZNF223,cd4_ctl,aged communities,-2.01375729064619,FALSE
+ZNF223,cd4_ctl,all other communities,-0.862621922311483,FALSE
+ZNF223,cd56_dim_nk,aged communities,2.30603323136195,TRUE
+ZNF223,cd56_dim_nk,all other communities,0.973409266037033,TRUE
+ZNF223,cd8_ctl,aged communities,-0.644814850325429,FALSE
+ZNF223,cd8_ctl,all other communities,-0.368889897950559,FALSE
+ZNF223,cd8_memory,aged communities,0.392599318235798,FALSE
+ZNF223,cd8_memory,all other communities,0.0344075460486594,FALSE
+ZNF223,gdt,aged communities,0.0176286805828264,FALSE
+ZNF223,gdt,all other communities,-0.50887508698608,FALSE
+ZNF223,mait,aged communities,0.926689823685222,FALSE
+ZNF223,mait,all other communities,0.158828749811375,FALSE
+ZNF223,nkt,aged communities,-0.222772246015553,FALSE
+ZNF223,nkt,all other communities,-0.187865321527566,FALSE
+ZNF225,cd4_ctl,aged communities,0.0595404441701977,FALSE
+ZNF225,cd4_ctl,all other communities,-1.41485647551007,FALSE
+ZNF225,cd56_dim_nk,aged communities,1.21365472739336,FALSE
+ZNF225,cd56_dim_nk,all other communities,-0.11724554655264,FALSE
+ZNF225,cd8_ctl,aged communities,1.00763115262701,TRUE
+ZNF225,cd8_ctl,all other communities,-0.795904413747072,TRUE
+ZNF225,cd8_memory,aged communities,1.12685721109603,TRUE
+ZNF225,cd8_memory,all other communities,-0.93013631671775,TRUE
+ZNF225,gdt,aged communities,0.657058427104575,TRUE
+ZNF225,gdt,all other communities,-1.29569322487505,TRUE
+ZNF225,mait,aged communities,0.806643733561156,FALSE
+ZNF225,mait,all other communities,-0.701682891887406,FALSE
+ZNF225,nkt,aged communities,1.2867875112782,TRUE
+ZNF225,nkt,all other communities,-0.902654337940567,TRUE
+ZNF287,cd4_ctl,aged communities,1.05765457988529,TRUE
+ZNF287,cd4_ctl,all other communities,-1.03272577726934,TRUE
+ZNF287,cd56_dim_nk,aged communities,0.743835854243241,TRUE
+ZNF287,cd56_dim_nk,all other communities,-1.09159223757606,TRUE
+ZNF287,cd8_ctl,aged communities,1.21051107014419,TRUE
+ZNF287,cd8_ctl,all other communities,-0.709694774604647,TRUE
+ZNF287,cd8_memory,aged communities,1.2288058159085,TRUE
+ZNF287,cd8_memory,all other communities,-0.860225256462302,TRUE
+ZNF287,gdt,aged communities,0.520598331019882,TRUE
+ZNF287,gdt,all other communities,-1.3563081411833,TRUE
+ZNF287,mait,aged communities,0.770804814141783,FALSE
+ZNF287,mait,all other communities,-0.61859476545317,FALSE
+ZNF287,nkt,aged communities,1.00501609585121,TRUE
+ZNF287,nkt,all other communities,-0.868085608645282,TRUE
+ZNF487,cd4_ctl,aged communities,1.33824053173308,TRUE
+ZNF487,cd4_ctl,all other communities,-0.703178806055042,TRUE
+ZNF487,cd56_dim_nk,aged communities,1.00764411556337,TRUE
+ZNF487,cd56_dim_nk,all other communities,-0.350282372742042,TRUE
+ZNF487,cd8_ctl,aged communities,1.23987561738152,TRUE
+ZNF487,cd8_ctl,all other communities,-0.700719264850557,TRUE
+ZNF487,cd8_memory,aged communities,0.687215214375786,TRUE
+ZNF487,cd8_memory,all other communities,-1.42197862409906,TRUE
+ZNF487,gdt,aged communities,0.615273595407768,TRUE
+ZNF487,gdt,all other communities,-1.16196533724737,TRUE
+ZNF487,mait,aged communities,-0.0743806396702927,FALSE
+ZNF487,mait,all other communities,-1.3947200401834,FALSE
+ZNF487,nkt,aged communities,1.14950991884309,TRUE
+ZNF487,nkt,all other communities,-0.230533908456834,TRUE
+ZNF77,cd4_ctl,aged communities,0.798677621150155,TRUE
+ZNF77,cd4_ctl,all other communities,-1.58500445823398,TRUE
+ZNF77,cd56_dim_nk,aged communities,1.22982185982881,FALSE
+ZNF77,cd56_dim_nk,all other communities,-0.0855379927707667,FALSE
+ZNF77,cd8_ctl,aged communities,1.04052619190345,TRUE
+ZNF77,cd8_ctl,all other communities,-0.73041196267245,TRUE
+ZNF77,cd8_memory,aged communities,0.749674894424984,TRUE
+ZNF77,cd8_memory,all other communities,-1.28794409399462,TRUE
+ZNF77,gdt,aged communities,0.715970018177367,FALSE
+ZNF77,gdt,all other communities,-0.818899611738375,FALSE
+ZNF77,mait,aged communities,0.144600426758702,FALSE
+ZNF77,mait,all other communities,-1.21925249891966,FALSE
+ZNF77,nkt,aged communities,1.31555605527749,FALSE
+ZNF77,nkt,all other communities,-0.267776449191092,FALSE
+ZNF879,cd4_ctl,aged communities,0.717331767369002,TRUE
+ZNF879,cd4_ctl,all other communities,-1.44819405002719,TRUE
+ZNF879,cd56_dim_nk,aged communities,1.4767959358992,FALSE
+ZNF879,cd56_dim_nk,all other communities,0.291465469537788,FALSE
+ZNF879,cd8_ctl,aged communities,0.763595756833962,FALSE
+ZNF879,cd8_ctl,all other communities,-0.607424579447294,FALSE
+ZNF879,cd8_memory,aged communities,0.43546787330959,FALSE
+ZNF879,cd8_memory,all other communities,-1.04857897603506,FALSE
+ZNF879,gdt,aged communities,0.627883334387979,TRUE
+ZNF879,gdt,all other communities,-1.55839816392886,TRUE
+ZNF879,mait,aged communities,0.909363056733626,TRUE
+ZNF879,mait,all other communities,-0.809818357928851,TRUE
+ZNF879,nkt,aged communities,1.00392787743289,TRUE
+ZNF879,nkt,all other communities,-0.753416944136765,TRUE

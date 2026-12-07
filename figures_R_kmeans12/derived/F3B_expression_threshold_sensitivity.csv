@@ -1,0 +1,49 @@
+celltype,min_cpm,n_expressed,n_diff
+cd4_ctl,0,1112,556
+cd8_memory,0,1112,528
+cd8_ctl,0,1112,504
+mait,0,1112,505
+gdt,0,1112,498
+nkt,0,1112,477
+cd56_dim_nk,0,1112,457
+cd4_ctl,0.5,713,157
+cd8_memory,0.5,718,135
+cd8_ctl,0.5,730,122
+mait,0.5,707,100
+gdt,0.5,720,107
+nkt,0.5,713,79
+cd56_dim_nk,0.5,740,85
+cd4_ctl,1,658,105
+cd8_memory,1,676,100
+cd8_ctl,1,675,80
+mait,1,654,50
+gdt,1,670,68
+nkt,1,668,46
+cd56_dim_nk,1,687,40
+cd4_ctl,2,597,74
+cd8_memory,2,615,77
+cd8_ctl,2,615,54
+mait,2,601,30
+gdt,2,609,48
+nkt,2,615,29
+cd56_dim_nk,2,626,23
+cd4_ctl,5,512,61
+cd8_memory,5,544,68
+cd8_ctl,5,528,45
+mait,5,525,23
+gdt,5,538,42
+nkt,5,539,25
+cd56_dim_nk,5,550,18
+cd4_ctl,10,418,52
+cd8_memory,10,438,54
+cd8_ctl,10,433,34
+mait,10,417,15
+gdt,10,432,30
+nkt,10,436,17
+cd56_dim_nk,10,463,14
+unique TFs,0,,599
+unique TFs,0.5,,243
+unique TFs,1,,172
+unique TFs,2,,118
+unique TFs,5,,98
+unique TFs,10,,81
