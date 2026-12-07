@@ -1,0 +1,1113 @@
+tf,importance_rank,in_top100,signature_direction
+SOX4,1,True,up
+HOXB7,2,True,up
+CEBPD,3,True,up
+MEOX1,4,True,not in signature
+HOXA1,5,True,not in signature
+ZNF90,6,True,up
+NR2F6,7,True,mixed
+BBX,8,True,not in signature
+NPAS2,9,True,down
+ZNF496,10,True,up
+SOX12,11,True,up
+HES4,12,True,down
+CXXC4,13,True,down
+ZNF627,14,True,down
+TFAP2E,15,True,up
+MECOM,16,True,not in signature
+TEAD3,17,True,down
+ZNF485,18,True,up
+ZNF615,19,True,not in signature
+MESP1,20,True,down
+ZBTB6,21,True,up
+HLF,22,True,down
+ZNF415,23,True,not in signature
+RXRG,24,True,not in signature
+DBP,25,True,up
+ZNF76,26,True,up
+RREB1,27,True,up
+TCF7,28,True,up
+ZNF257,29,True,mixed
+AHR,30,True,down
+GCM2,31,True,not in signature
+ZKSCAN7,32,True,down
+ZNF662,33,True,down
+ELF4,34,True,up
+XBP1,35,True,up
+RELB,36,True,up
+POU6F1,37,True,up
+JDP2,38,True,up
+PITX3,39,True,not in signature
+ZNF17,40,True,up
+CXXC5,41,True,mixed
+GRHL2,42,True,not in signature
+POGK,43,True,not in signature
+ETV2,44,True,up
+ZNF445,45,True,down
+GATA6,46,True,mixed
+POU3F1,47,True,down
+ZBTB45,48,True,down
+HSF5,49,True,down
+ARID5B,50,True,up
+ZNF223,51,True,up
+DRGX,52,True,not in signature
+ZNF611,53,True,up
+ZNF41,54,True,up
+ZNF235,55,True,up
+CDC5L,56,True,not in signature
+SIX4,57,True,not in signature
+ZKSCAN5,58,True,up
+TGIF2,59,True,up
+TCF4,60,True,up
+TFCP2,61,True,up
+ZNF345,62,True,up
+OLIG2,63,True,not in signature
+RBPJL,64,True,not in signature
+ZNF385D,65,True,down
+MLXIP,66,True,mixed
+ZNF384,67,True,up
+ZNF777,68,True,up
+HOXB6,69,True,not in signature
+FOXA1,70,True,not in signature
+HOXD13,71,True,not in signature
+ZNF620,72,True,down
+FOXM1,73,True,down
+MAFB,74,True,up
+ZFP90,75,True,up
+ZNF786,76,True,up
+ZNF534,77,True,mixed
+TFAP4,78,True,up
+ZNF341,79,True,up
+ZNF276,80,True,up
+ZNF175,81,True,up
+ZSCAN30,82,True,up
+RUNX2,83,True,up
+EVX1,84,True,not in signature
+GFI1B,85,True,up
+E2F1,86,True,not in signature
+GLI1,87,True,not in signature
+NR1D1,88,True,up
+FOXI3,89,True,not in signature
+ZNF701,90,True,up
+ZNF483,91,True,up
+BATF3,92,True,up
+TCF7L2,93,True,up
+ZNF550,94,True,up
+RFX4,95,True,not in signature
+ZNF596,96,True,up
+PBX4,97,True,up
+FOXO4,98,True,up
+ZNF202,99,True,up
+NHLH1,100,True,not in signature
+SOX5,101,False,not in signature
+FOXB1,102,False,not in signature
+ZNF396,103,False,down
+HMBOX1,104,False,down
+HOXC12,105,False,not in signature
+FOXR2,106,False,not in signature
+ZBTB7B,107,False,up
+MBD2,108,False,up
+EBF1,109,False,not in signature
+TLX1,110,False,not in signature
+GATA3,111,False,up
+ZNF680,112,False,up
+FOXS1,113,False,not in signature
+OLIG1,114,False,down
+ZFHX3,115,False,down
+ZNF141,116,False,up
+ALX1,117,False,not in signature
+HOXC13,118,False,not in signature
+FBXL19,119,False,down
+FOXG1,120,False,not in signature
+AR,121,False,not in signature
+NFIB,122,False,not in signature
+GCM1,123,False,not in signature
+SOX1,124,False,not in signature
+MSX1,125,False,not in signature
+SPDEF,126,False,not in signature
+NKX2-6,127,False,not in signature
+FOXN3,128,False,up
+POU6F2,129,False,not in signature
+SP6,130,False,not in signature
+ZBTB12,131,False,not in signature
+ZNF713,132,False,up
+PITX2,133,False,not in signature
+ZNF281,134,False,up
+NKX2-8,135,False,not in signature
+ZKSCAN2,136,False,up
+ZNF529,137,False,up
+POU2F2,138,False,up
+SREBF1,139,False,up
+EHF,140,False,not in signature
+CDX1,141,False,not in signature
+MYB,142,False,not in signature
+ZNF135,143,False,mixed
+ZNF354B,144,False,up
+MIXL1,145,False,not in signature
+ZBTB48,146,False,up
+ZNF3,147,False,up
+GLI4,148,False,up
+ZNF211,149,False,down
+ZNF334,150,False,not in signature
+ZNF285,151,False,not in signature
+EN2,152,False,not in signature
+TLX3,153,False,not in signature
+ZNF554,154,False,up
+ZNF783,155,False,up
+CREB3,156,False,up
+HOXD3,157,False,not in signature
+HOXC5,158,False,not in signature
+ZNF419,159,False,up
+ZNF486,160,False,up
+LMX1A,161,False,not in signature
+TBX19,162,False,up
+CREBL2,163,False,down
+TIGD1,164,False,down
+ZBTB37,165,False,up
+HMG20B,166,False,not in signature
+ZNF324B,167,False,down
+LIN54,168,False,up
+ZNF317,169,False,up
+ZFX,170,False,up
+HOXD4,171,False,not in signature
+BHLHE40,172,False,up
+TCF12,173,False,up
+ZNF558,174,False,up
+GABPA,175,False,up
+TAL2,176,False,not in signature
+MSC,177,False,mixed
+PAX6,178,False,down
+TFAP2C,179,False,not in signature
+RFX7,180,False,up
+RELA,181,False,up
+ZFP82,182,False,up
+DMRTB1,183,False,not in signature
+ISL1,184,False,not in signature
+HNF1B,185,False,not in signature
+BACH1,186,False,up
+MESP2,187,False,not in signature
+RORC,188,False,mixed
+ZNF329,189,False,up
+ZNF671,190,False,up
+TBX6,191,False,not in signature
+ATF7,192,False,up
+FOXB2,193,False,not in signature
+STAT2,194,False,up
+ZNF418,195,False,mixed
+ZNF677,196,False,up
+BSX,197,False,not in signature
+ISX,198,False,not in signature
+MAFF,199,False,up
+FOXI2,200,False,not in signature
+NR2C2,201,False,up
+CENPB,202,False,not in signature
+ZBTB49,203,False,up
+HOXC8,204,False,not in signature
+PKNOX1,205,False,up
+CREBZF,206,False,up
+FOXN4,207,False,not in signature
+TP53,208,False,up
+CDX4,209,False,not in signature
+ZNF32,210,False,up
+ZNF695,211,False,not in signature
+ZBTB7C,212,False,not in signature
+JRKL,213,False,down
+SOX15,214,False,not in signature
+TBX10,215,False,not in signature
+ZNF333,216,False,up
+DLX4,217,False,not in signature
+ZNF350,218,False,up
+OSR2,219,False,not in signature
+NFIX,220,False,mixed
+TBX5,221,False,not in signature
+FOXP1,222,False,up
+HOXA11,223,False,not in signature
+ZNF774,224,False,not in signature
+GATA5,225,False,not in signature
+KLF14,226,False,not in signature
+ZIC2,227,False,not in signature
+ZNF570,228,False,up
+TBP,229,False,up
+ZNF787,230,False,up
+ZNF552,231,False,up
+ATF6B,232,False,up
+SP3,233,False,up
+TBX1,234,False,not in signature
+ZFP14,235,False,up
+TWIST2,236,False,not in signature
+ZKSCAN3,237,False,up
+SOX9,238,False,not in signature
+MYC,239,False,mixed
+LIN28A,240,False,not in signature
+ZNF805,241,False,up
+ETV3L,242,False,not in signature
+CREB1,243,False,up
+ETV5,244,False,not in signature
+MYCN,245,False,not in signature
+OVOL2,246,False,not in signature
+ZNF383,247,False,up
+FOXL1,248,False,not in signature
+ZBTB42,249,False,up
+ZNF44,250,False,mixed
+BPTF,251,False,up
+FEZF2,252,False,not in signature
+ZNF479,253,False,not in signature
+ZNF169,254,False,up
+PLAG1,255,False,mixed
+ZNF823,256,False,up
+ZIK1,257,False,up
+TCF21,258,False,not in signature
+EGR3,259,False,not in signature
+KLF1,260,False,not in signature
+HOXA2,261,False,not in signature
+SPIC,262,False,not in signature
+RXRB,263,False,up
+ZNF77,264,False,up
+ARGFX,265,False,not in signature
+BHLHE23,266,False,not in signature
+HOXA9,267,False,not in signature
+HEY2,268,False,not in signature
+ZNF214,269,False,not in signature
+RHOXF2,270,False,not in signature
+HESX1,271,False,not in signature
+LBX2,272,False,not in signature
+ASCL2,273,False,up
+FOXP4,274,False,up
+FOXL2,275,False,not in signature
+HNF1A,276,False,not in signature
+HOXB8,277,False,not in signature
+ELK4,278,False,up
+HOXC11,279,False,not in signature
+ZNF708,280,False,up
+ZNF25,281,False,down
+PRDM6,282,False,not in signature
+IRF4,283,False,up
+ZNF585A,284,False,up
+REL,285,False,up
+TFE3,286,False,up
+ZNF557,287,False,up
+LEF1,288,False,mixed
+HES1,289,False,down
+SHOX2,290,False,not in signature
+SPIB,291,False,up
+TBX3,292,False,not in signature
+ZNF354C,293,False,up
+PLAGL1,294,False,up
+MECP2,295,False,up
+NR2F2,296,False,not in signature
+ZNF132,297,False,not in signature
+ESRRB,298,False,not in signature
+MSGN1,299,False,not in signature
+ZNF652,300,False,not in signature
+ZNF501,301,False,not in signature
+ESR2,302,False,not in signature
+ZNF846,303,False,up
+ZNF136,304,False,up
+ZNF704,305,False,not in signature
+ZNF33A,306,False,up
+TAL1,307,False,down
+POU2F3,308,False,not in signature
+FOXO1,309,False,up
+ZNF527,310,False,up
+OSR1,311,False,not in signature
+DBX1,312,False,not in signature
+NR1D2,313,False,up
+NKX2-3,314,False,not in signature
+HMX2,315,False,not in signature
+ARNT2,316,False,not in signature
+ZNF791,317,False,down
+TGIF1,318,False,up
+FOXD3,319,False,not in signature
+ZNF23,320,False,up
+NFKB2,321,False,up
+HOXA3,322,False,not in signature
+VAX2,323,False,not in signature
+FOXC2,324,False,not in signature
+ATF4,325,False,up
+PGR,326,False,not in signature
+PROP1,327,False,not in signature
+AC023509.3,328,False,down
+PAX9,329,False,not in signature
+ZBTB1,330,False,up
+ZNF430,331,False,up
+ZSCAN23,332,False,not in signature
+KLF7,333,False,mixed
+ZNF649,334,False,up
+USF1,335,False,up
+CCDC169-SOHLH2,336,False,not in signature
+ZNF101,337,False,up
+ZIM3,338,False,not in signature
+AIRE,339,False,not in signature
+PAX2,340,False,not in signature
+TWIST1,341,False,not in signature
+ZBTB26,342,False,up
+FOXH1,343,False,down
+FOXR1,344,False,not in signature
+TEAD1,345,False,not in signature
+ZNF133,346,False,mixed
+TBR1,347,False,not in signature
+ZNF684,348,False,up
+SRY,349,False,not in signature
+IRF1,350,False,up
+POU5F1B,351,False,not in signature
+SNAI1,352,False,not in signature
+TIGD2,353,False,down
+ZIC3,354,False,not in signature
+NFYC,355,False,down
+ZNF16,356,False,up
+PAX4,357,False,not in signature
+GSC,358,False,not in signature
+DBX2,359,False,not in signature
+ZNF641,360,False,up
+DUXA,361,False,not in signature
+ZNF614,362,False,not in signature
+POU4F1,363,False,not in signature
+ZNF273,364,False,up
+SP2,365,False,up
+HES2,366,False,not in signature
+TBX15,367,False,not in signature
+CREB3L4,368,False,up
+MEF2D,369,False,up
+PRDM4,370,False,up
+BARHL1,371,False,not in signature
+ZNF254,372,False,not in signature
+E2F4,373,False,up
+ZNF432,374,False,up
+HOXC9,375,False,not in signature
+ZNF354A,376,False,up
+NANOG,377,False,not in signature
+NR5A1,378,False,not in signature
+ZNF669,379,False,up
+ZNF35,380,False,up
+ZNF768,381,False,up
+ARID5A,382,False,up
+ZBTB7A,383,False,up
+THAP11,384,False,up
+ZNF19,385,False,not in signature
+SIX2,386,False,not in signature
+ZNF682,387,False,up
+FOXI1,388,False,not in signature
+LHX1,389,False,not in signature
+ZNF10,390,False,up
+POU1F1,391,False,not in signature
+ZNF440,392,False,up
+HES5,393,False,not in signature
+KLF3,394,False,up
+HHEX,395,False,down
+ZNF502,396,False,up
+CPEB1,397,False,not in signature
+E2F2,398,False,mixed
+MEIS1,399,False,mixed
+BHLHE22,400,False,not in signature
+SP4,401,False,up
+AC138696.1,402,False,not in signature
+KLF12,403,False,up
+ZHX1,404,False,not in signature
+TET1,405,False,down
+ZNF157,406,False,not in signature
+ZSCAN4,407,False,not in signature
+NR2F1,408,False,not in signature
+CENPBD1,409,False,down
+MAF,410,False,up
+ZSCAN31,411,False,down
+ETS2,412,False,up
+TBX18,413,False,not in signature
+GLIS2,414,False,not in signature
+ZNF563,415,False,up
+TBX21,416,False,up
+PKNOX2,417,False,not in signature
+SHOX,418,False,not in signature
+RFX5,419,False,up
+STAT6,420,False,up
+HOXB4,421,False,up
+CLOCK,422,False,up
+ZBTB22,423,False,not in signature
+NEUROD2,424,False,not in signature
+RARA,425,False,up
+PRDM14,426,False,not in signature
+ZBED1,427,False,down
+KLF8,428,False,up
+ZNF524,429,False,up
+ZNF184,430,False,up
+MTF1,431,False,up
+SCRT2,432,False,not in signature
+DPF1,433,False,not in signature
+MNT,434,False,up
+ZNF674,435,False,up
+PBX3,436,False,not in signature
+ZBTB33,437,False,up
+ZNF431,438,False,up
+ZNF484,439,False,up
+MEF2C,440,False,up
+ZNF302,441,False,up
+ZNF567,442,False,up
+ZNF324,443,False,up
+POU5F1,444,False,not in signature
+BARX1,445,False,not in signature
+ZNF780A,446,False,up
+ZNF692,447,False,up
+SOHLH2,448,False,not in signature
+RORA,449,False,up
+ZFP64,450,False,up
+JUN,451,False,up
+ZSCAN29,452,False,up
+HNF4G,453,False,not in signature
+E2F8,454,False,not in signature
+HOXB3,455,False,down
+MZF1,456,False,up
+NR1I3,457,False,down
+ELK1,458,False,up
+PHOX2A,459,False,not in signature
+HSF2,460,False,up
+SOX2,461,False,not in signature
+E2F3,462,False,up
+GRHL1,463,False,down
+ETS1,464,False,up
+REST,465,False,up
+KLF13,466,False,up
+ISL2,467,False,not in signature
+ZNF506,468,False,up
+DNMT1,469,False,up
+ZBTB20,470,False,down
+ZNF540,471,False,down
+ZNF232,472,False,down
+MGA,473,False,up
+NR1I2,474,False,not in signature
+BCL11A,475,False,up
+CEBPG,476,False,up
+ZNF776,477,False,up
+CREM,478,False,up
+DLX5,479,False,not in signature
+ZNF224,480,False,up
+ZKSCAN1,481,False,up
+ZNF100,482,False,up
+NR4A1,483,False,up
+ZNF337,484,False,up
+KLF2,485,False,up
+SOX10,486,False,not in signature
+ZNF626,487,False,up
+HOXA10,488,False,mixed
+NFATC2,489,False,up
+HSFY1,490,False,not in signature
+ZNF443,491,False,not in signature
+LCORL,492,False,up
+TEF,493,False,mixed
+ZNF528,494,False,up
+ZNF714,495,False,up
+ZNF619,496,False,mixed
+ETV1,497,False,not in signature
+HAND1,498,False,not in signature
+HOXA4,499,False,down
+IRF8,500,False,up
+ZNF280A,501,False,not in signature
+ZZZ3,502,False,not in signature
+ZNF543,503,False,mixed
+FOXQ1,504,False,not in signature
+ZNF880,505,False,up
+ZNF75A,506,False,up
+E2F5,507,False,not in signature
+ZNF564,508,False,up
+RAX,509,False,not in signature
+ZNF212,510,False,up
+NFYA,511,False,not in signature
+EGR1,512,False,up
+ZNF468,513,False,up
+ZNF71,514,False,up
+TET3,515,False,not in signature
+CIC,516,False,up
+SIX3,517,False,not in signature
+ONECUT1,518,False,not in signature
+POU2F1,519,False,up
+SALL4,520,False,not in signature
+ZIC4,521,False,not in signature
+ZNF879,522,False,up
+ZBTB43,523,False,up
+SP8,524,False,not in signature
+TOPORS,525,False,down
+RARB,526,False,not in signature
+NFIC,527,False,up
+DLX2,528,False,not in signature
+PAX3,529,False,not in signature
+SPZ1,530,False,not in signature
+VENTX,531,False,down
+TEAD4,532,False,not in signature
+ZNF154,533,False,mixed
+KMT2A,534,False,not in signature
+ZNF24,535,False,up
+ZNF394,536,False,up
+POU3F4,537,False,not in signature
+NFKB1,538,False,up
+HOXA5,539,False,not in signature
+STAT5A,540,False,up
+HMG20A,541,False,not in signature
+ELK3,542,False,up
+ZNF143,543,False,up
+POU4F3,544,False,not in signature
+ZBTB17,545,False,up
+BATF,546,False,up
+HMX3,547,False,not in signature
+PITX1,548,False,not in signature
+HOXB1,549,False,not in signature
+ZNF250,550,False,up
+JUND,551,False,up
+ZNF433,552,False,down
+IRF2,553,False,up
+ZNF613,554,False,up
+MXD1,555,False,up
+FOXE1,556,False,not in signature
+LHX9,557,False,not in signature
+ZNF22,558,False,up
+NEUROG1,559,False,not in signature
+THAP1,560,False,up
+ZNF222,561,False,up
+ZNF660,562,False,not in signature
+ZBTB32,563,False,not in signature
+ETV6,564,False,up
+EVX2,565,False,not in signature
+NRF1,566,False,up
+THRA,567,False,up
+IKZF3,568,False,up
+TGIF2LX,569,False,not in signature
+ZFP69,570,False,up
+ZNF134,571,False,up
+ATOH1,572,False,not in signature
+HOXB9,573,False,not in signature
+ZNF248,574,False,up
+UBP1,575,False,up
+ZNF417,576,False,up
+ZNF423,577,False,not in signature
+NOBOX,578,False,not in signature
+MLXIPL,579,False,not in signature
+HOMEZ,580,False,down
+RUNX1,581,False,up
+ZNF177,582,False,down
+EGR2,583,False,mixed
+BCL6,584,False,up
+DMRT2,585,False,not in signature
+HOXA13,586,False,not in signature
+NFATC1,587,False,up
+ATF1,588,False,up
+ELF2,589,False,up
+LHX2,590,False,not in signature
+ZNF782,591,False,up
+ZNF454,592,False,not in signature
+MEF2A,593,False,up
+ZNF441,594,False,up
+ZNF18,595,False,up
+KLF5,596,False,not in signature
+ZNF705G,597,False,not in signature
+VEZF1,598,False,up
+MEIS3,599,False,not in signature
+ZNF425,600,False,not in signature
+NR2E1,601,False,not in signature
+ZNF416,602,False,not in signature
+FOSL1,603,False,not in signature
+NR5A2,604,False,not in signature
+NKX6-3,605,False,not in signature
+ZNF274,606,False,up
+ZNF398,607,False,up
+FOXC1,608,False,not in signature
+YY2,609,False,not in signature
+ELF3,610,False,not in signature
+ZNF121,611,False,up
+DUX4,612,False,not in signature
+PTF1A,613,False,not in signature
+IRX1,614,False,not in signature
+VSX1,615,False,not in signature
+ZNF146,616,False,up
+MAFG,617,False,up
+MNX1,618,False,not in signature
+E2F7,619,False,not in signature
+TBX2,620,False,not in signature
+ZFHX2,621,False,not in signature
+NEUROG2,622,False,not in signature
+NRL,623,False,not in signature
+ZFP1,624,False,up
+ZNF764,625,False,up
+PPARD,626,False,up
+CTCF,627,False,up
+SMAD5,628,False,up
+MAFA,629,False,not in signature
+ZBTB3,630,False,mixed
+KLF4,631,False,up
+FOXA3,632,False,not in signature
+FOXF2,633,False,not in signature
+ZNF766,634,False,up
+TCF7L1,635,False,not in signature
+SOX13,636,False,up
+ZNF467,637,False,mixed
+ZSCAN1,638,False,not in signature
+ZNF580,639,False,up
+NOTO,640,False,not in signature
+ZNF792,641,False,up
+DMRT3,642,False,not in signature
+GATA1,643,False,not in signature
+ZNF808,644,False,up
+ZNF784,645,False,up
+KLF11,646,False,up
+SOX6,647,False,not in signature
+NEUROD4,648,False,not in signature
+HEY1,649,False,not in signature
+ARNTL,650,False,down
+ZNF8,651,False,up
+NKX1-2,652,False,not in signature
+ZNF549,653,False,up
+ZNF284,654,False,not in signature
+DMRT1,655,False,not in signature
+DLX6,656,False,not in signature
+ZNF565,657,False,down
+SMAD4,658,False,up
+HOXD12,659,False,not in signature
+GBX1,660,False,not in signature
+HES6,661,False,up
+ARID3B,662,False,mixed
+ZNF174,663,False,mixed
+FOXD2,664,False,up
+PDX1,665,False,not in signature
+ZNF770,666,False,up
+STAT3,667,False,up
+ARNT,668,False,up
+ZNF891,669,False,up
+MSX2,670,False,not in signature
+ZNF213,671,False,up
+ZNF74,672,False,down
+RORB,673,False,not in signature
+ZNF771,674,False,mixed
+ZNF26,675,False,up
+MEOX2,676,False,not in signature
+NR2E3,677,False,not in signature
+SOX7,678,False,not in signature
+ZNF311,679,False,not in signature
+ZNF492,680,False,down
+DLX3,681,False,not in signature
+ALX3,682,False,not in signature
+ZNF740,683,False,up
+SOX30,684,False,not in signature
+FOS,685,False,up
+KLF9,686,False,up
+ZNF30,687,False,up
+TLX2,688,False,not in signature
+YBX2,689,False,not in signature
+GLI2,690,False,not in signature
+ELF5,691,False,not in signature
+FOXP2,692,False,not in signature
+SOX8,693,False,down
+INSM1,694,False,not in signature
+ZNF410,695,False,up
+ZNF730,696,False,not in signature
+LHX8,697,False,not in signature
+TFEB,698,False,up
+HOXB13,699,False,not in signature
+FOSL2,700,False,up
+HOXC10,701,False,not in signature
+HOXB2,702,False,up
+HSF1,703,False,up
+EN1,704,False,not in signature
+TBX20,705,False,not in signature
+RARG,706,False,up
+NR1H4,707,False,not in signature
+IRX5,708,False,not in signature
+ZNF81,709,False,up
+FOXK1,710,False,up
+SOX21,711,False,not in signature
+RFX1,712,False,up
+E2F6,713,False,up
+ZNF586,714,False,up
+PRDM9,715,False,not in signature
+SKOR1,716,False,not in signature
+ZNF282,717,False,up
+KDM2B,718,False,down
+PRDM1,719,False,up
+HOXA7,720,False,not in signature
+CDX2,721,False,not in signature
+ZNF33B,722,False,up
+TP63,723,False,not in signature
+ZNF267,724,False,up
+ATOH7,725,False,not in signature
+HSF4,726,False,not in signature
+STAT4,727,False,up
+TBPL2,728,False,not in signature
+ZNF439,729,False,mixed
+TCFL5,730,False,up
+GSC2,731,False,not in signature
+FEV,732,False,not in signature
+HIC1,733,False,mixed
+ERG,734,False,not in signature
+CREB3L1,735,False,not in signature
+ESR1,736,False,not in signature
+MEF2B,737,False,up
+ZNF561,738,False,up
+NKX1-1,739,False,not in signature
+IRX4,740,False,not in signature
+SOX3,741,False,not in signature
+ZNF320,742,False,not in signature
+MYRF,743,False,not in signature
+SNAI3,744,False,up
+GTF3A,745,False,up
+RHOXF2B,746,False,not in signature
+XPA,747,False,up
+LHX4,748,False,not in signature
+FEZF1,749,False,not in signature
+ZNF707,750,False,up
+ZNF225,751,False,up
+PRDM5,752,False,not in signature
+ELF1,753,False,up
+HOXD8,754,False,not in signature
+ZNF140,755,False,up
+ZNF335,756,False,up
+NFYB,757,False,not in signature
+GATA4,758,False,not in signature
+STAT1,759,False,up
+SOX17,760,False,not in signature
+SIX1,761,False,not in signature
+ZNF287,762,False,up
+FOXO6,763,False,not in signature
+ZNF789,764,False,up
+LCOR,765,False,up
+ZSCAN22,766,False,mixed
+SOX14,767,False,not in signature
+OTX2,768,False,not in signature
+RFX3,769,False,up
+ZSCAN16,770,False,up
+NFATC3,771,False,up
+TFAP2A,772,False,not in signature
+PATZ1,773,False,up
+HES7,774,False,down
+ZNF264,775,False,up
+MTF2,776,False,up
+PAX1,777,False,not in signature
+ZNF37A,778,False,up
+TFEC,779,False,not in signature
+ZNF436,780,False,up
+ZNF28,781,False,up
+ZNF574,782,False,up
+THRB,783,False,not in signature
+PPARA,784,False,up
+ZIC1,785,False,not in signature
+PBX1,786,False,not in signature
+NKX6-2,787,False,not in signature
+FOXA2,788,False,not in signature
+MYOD1,789,False,not in signature
+BORCS8-MEF2B,790,False,not in signature
+NKX6-1,791,False,not in signature
+NR3C2,792,False,up
+TPRX1,793,False,not in signature
+ZNF93,794,False,up
+HMX1,795,False,not in signature
+GATA2,796,False,not in signature
+HINFP,797,False,up
+ZNF573,798,False,up
+EPAS1,799,False,down
+DPF3,800,False,down
+OTX1,801,False,not in signature
+GMEB2,802,False,not in signature
+HAND2,803,False,not in signature
+ZNF7,804,False,up
+HOXB5,805,False,not in signature
+IRX3,806,False,not in signature
+ZNF605,807,False,up
+ZSCAN5C,808,False,not in signature
+SREBF2,809,False,up
+ZNF737,810,False,down
+HEYL,811,False,not in signature
+MSANTD3,812,False,up
+MYF6,813,False,not in signature
+HSFY2,814,False,not in signature
+ZNF566,815,False,up
+IRF7,816,False,up
+NKX2-1,817,False,not in signature
+IRF9,818,False,up
+PHF1,819,False,not in signature
+ZNF263,820,False,up
+TFCP2L1,821,False,down
+GSX1,822,False,not in signature
+TFDP3,823,False,not in signature
+MITF,824,False,not in signature
+ZFP28,825,False,mixed
+ZNF667,826,False,down
+ZSCAN9,827,False,mixed
+IKZF1,828,False,up
+FOXJ2,829,False,up
+ARX,830,False,not in signature
+FOXJ3,831,False,up
+SCRT1,832,False,not in signature
+ZNF205,833,False,not in signature
+GSX2,834,False,not in signature
+EMX2,835,False,not in signature
+POU3F3,836,False,not in signature
+BARHL2,837,False,not in signature
+ZNF519,838,False,up
+ZNF790,839,False,up
+HIC2,840,False,up
+ZNF45,841,False,up
+ZNF114,842,False,down
+NHLH2,843,False,not in signature
+ZNF621,844,False,up
+ZNF821,845,False,up
+UNCX,846,False,not in signature
+HKR1,847,False,not in signature
+MYOG,848,False,not in signature
+ZNF98,849,False,not in signature
+SP9,850,False,not in signature
+BARX2,851,False,not in signature
+RUNX3,852,False,up
+ZFP69B,853,False,mixed
+SMAD3,854,False,up
+CTCFL,855,False,not in signature
+OTP,856,False,not in signature
+HDX,857,False,not in signature
+FOXO3,858,False,up
+ZNF860,859,False,not in signature
+PRRX2,860,False,not in signature
+LYL1,861,False,up
+CUX1,862,False,not in signature
+HOXC4,863,False,up
+LIN28B,864,False,not in signature
+JUNB,865,False,up
+ZNF490,866,False,up
+MEIS2,867,False,not in signature
+ZNF266,868,False,up
+POU3F2,869,False,not in signature
+ZBTB14,870,False,up
+ESRRG,871,False,not in signature
+ZNF460,872,False,up
+CEBPA,873,False,up
+GLIS1,874,False,not in signature
+TCF3,875,False,up
+HSFX2,876,False,not in signature
+NKX3-2,877,False,not in signature
+FIGLA,878,False,not in signature
+KLF15,879,False,not in signature
+PROX1,880,False,not in signature
+STAT5B,881,False,up
+ZNF200,882,False,up
+ZNF530,883,False,up
+ONECUT2,884,False,not in signature
+RXRA,885,False,up
+ZNF765,886,False,up
+ZNF84,887,False,up
+THAP12,888,False,mixed
+CUX2,889,False,not in signature
+MAZ,890,False,up
+NR1H2,891,False,up
+OVOL1,892,False,not in signature
+ZNF442,893,False,down
+MAX,894,False,up
+YY1,895,False,up
+LHX6,896,False,not in signature
+SOX18,897,False,not in signature
+NKX3-1,898,False,mixed
+SIX5,899,False,not in signature
+HOXA6,900,False,not in signature
+ZNF525,901,False,up
+FOXE3,902,False,not in signature
+TFDP2,903,False,up
+ETV3,904,False,up
+CEBPB,905,False,up
+EGR4,906,False,not in signature
+BCL11B,907,False,up
+ZNF382,908,False,up
+ZFP41,909,False,mixed
+ZNF296,910,False,not in signature
+NR1H3,911,False,not in signature
+ZNF304,912,False,up
+ZFY,913,False,mixed
+CREB5,914,False,down
+PPARG,915,False,not in signature
+SP1,916,False,up
+RFX6,917,False,not in signature
+ZEB1,918,False,up
+ZNF181,919,False,up
+ZNF444,920,False,up
+MXI1,921,False,up
+CRX,922,False,not in signature
+TFAP2D,923,False,not in signature
+ZNF716,924,False,not in signature
+PHOX2B,925,False,not in signature
+DPRX,926,False,not in signature
+NFE2L2,927,False,up
+ONECUT3,928,False,not in signature
+ZFP3,929,False,up
+WT1,930,False,not in signature
+ZNF616,931,False,up
+NR6A1,932,False,not in signature
+HOXD11,933,False,not in signature
+ZNF197,934,False,up
+TP73,935,False,not in signature
+SEBOX,936,False,not in signature
+KLF10,937,False,up
+ZNF12,938,False,up
+ZNF555,939,False,up
+ETV4,940,False,not in signature
+RAX2,941,False,not in signature
+IRX6,942,False,not in signature
+ZNF816,943,False,up
+BCL6B,944,False,not in signature
+RBPJ,945,False,up
+DMBX1,946,False,not in signature
+ZNF34,947,False,up
+ZNF189,948,False,up
+MYPOP,949,False,down
+TEAD2,950,False,not in signature
+ZNF300,951,False,up
+PRRX1,952,False,not in signature
+ZIC5,953,False,not in signature
+NANOGP8,954,False,not in signature
+TIGD6,955,False,down
+NKX2-5,956,False,not in signature
+NEUROD6,957,False,not in signature
+PAX7,958,False,not in signature
+ZNF562,959,False,not in signature
+USF2,960,False,up
+ZNF547,961,False,not in signature
+KLF16,962,False,up
+ZNF749,963,False,up
+SNAI2,964,False,not in signature
+ZIM2,965,False,not in signature
+NR2C1,966,False,up
+ARID3C,967,False,not in signature
+MYBL1,968,False,up
+LHX5,969,False,not in signature
+ERF,970,False,up
+DMRTA1,971,False,not in signature
+ZNF675,972,False,up
+MYBL2,973,False,down
+TFDP1,974,False,up
+ZNF582,975,False,up
+GFI1,976,False,up
+MBNL2,977,False,up
+ZNF180,978,False,up
+ESX1,979,False,not in signature
+ESRRA,980,False,up
+PROX2,981,False,not in signature
+NFATC4,982,False,not in signature
+FOXF1,983,False,not in signature
+ZNF487,984,False,up
+ANHX,985,False,not in signature
+ZNF260,986,False,up
+ZNF2,987,False,up
+ST18,988,False,not in signature
+ZBTB2,989,False,up
+YBX3,990,False,mixed
+VSX2,991,False,not in signature
+TBX4,992,False,not in signature
+ASCL1,993,False,not in signature
+ZNF69,994,False,mixed
+BHLHA15,995,False,not in signature
+YBX1,996,False,up
+FLI1,997,False,up
+EMX1,998,False,not in signature
+ZNF653,999,False,not in signature
+IRF5,1000,False,up
+DMRTA2,1001,False,not in signature
+ZNF681,1002,False,up
+IRF3,1003,False,up
+FOXK2,1004,False,up
+ATF2,1005,False,up
+VDR,1006,False,not in signature
+NAIF1,1007,False,not in signature
+LBX1,1008,False,not in signature
+ZNF79,1009,False,up
+ATF6,1010,False,up
+SIX6,1011,False,not in signature
+IRX2,1012,False,not in signature
+HOXC6,1013,False,not in signature
+MLX,1014,False,up
+RFX8,1015,False,not in signature
+ZNF691,1016,False,up
+SKOR2,1017,False,not in signature
+ZNF513,1018,False,up
+RBAK,1019,False,up
+FOXN2,1020,False,up
+CEBPE,1021,False,not in signature
+ZNF571,1022,False,up
+LHX3,1023,False,not in signature
+VAX1,1024,False,not in signature
+TERF2,1025,False,not in signature
+RHOXF1,1026,False,not in signature
+NR3C1,1027,False,up
+ZNF480,1028,False,up
+OLIG3,1029,False,not in signature
+HSFX1,1030,False,not in signature
+FOXD1,1031,False,mixed
+PLAGL2,1032,False,up
+T,1033,False,not in signature
+MYNN,1034,False,up
+HOXD1,1035,False,not in signature
+TFAP2B,1036,False,not in signature
+ZNF182,1037,False,up
+BHLHE41,1038,False,not in signature
+ZNF331,1039,False,up
+CREB3L2,1040,False,up
+ZSCAN5,1041,False,not in signature
+ZNF793,1042,False,up
+FOXP3,1043,False,not in signature
+ZNF75D,1044,False,up
+ZNF548,1045,False,up
+GLIS3,1046,False,not in signature
+ZBTB44,1047,False,up
+PAX5,1048,False,up
+NEUROD1,1049,False,not in signature
+ZNF778,1050,False,up
+ZBTB18,1051,False,up
+DLX1,1052,False,not in signature
+SPI1,1053,False,up
+ZNF655,1054,False,up
+ZNF584,1055,False,up
+ZNF736,1056,False,up
+RFX2,1057,False,not in signature
+GLI3,1058,False,not in signature
+NFE2,1059,False,up
+HNF4A,1060,False,not in signature
+TGIF2LY,1061,False,not in signature
+HIF1A,1062,False,up
+NKX2-4,1063,False,not in signature
+SRF,1064,False,up
+KLF17,1065,False,not in signature
+ZFP42,1066,False,not in signature
+NFE2L1,1067,False,up
+ZNF799,1068,False,not in signature
+PBX2,1069,False,up
+ZNF449,1070,False,up
+ZNF429,1071,False,up
+ZNF587,1072,False,up
+MYT1L,1073,False,down
+DMRTC2,1074,False,not in signature
+ZNF597,1075,False,up
+HOXD10,1076,False,not in signature
+HOXD9,1077,False,not in signature
+NEUROG3,1078,False,not in signature
+KLF6,1079,False,up
+HLX,1080,False,down
+ZNF785,1081,False,mixed
+ALX4,1082,False,not in signature
+IRF6,1083,False,not in signature
+MAFK,1084,False,up
+POU4F2,1085,False,not in signature
+FOSB,1086,False,up
+KDM2A,1087,False,down
+BACH2,1088,False,up
+ZNF343,1089,False,up
+NKX2-2,1090,False,not in signature
+ZNF594,1091,False,mixed
+GMEB1,1092,False,up
+PAX8,1093,False,down
+ZNF711,1094,False,mixed
+ZNF610,1095,False,not in signature
+GBX2,1096,False,not in signature
+FERD3L,1097,False,not in signature
+NFAT5,1098,False,up
+NFIA,1099,False,up
+NR4A3,1100,False,mixed
+LMX1B,1101,False,not in signature
+EOMES,1102,False,up
+ATF3,1103,False,up
+ZNF283,1104,False,up
+ETV7,1105,False,mixed
+ZNF595,1106,False,down
+ZNF85,1107,False,up
+ZNF322,1108,False,up
+ZNF124,1109,False,up
+ZFP57,1110,False,not in signature
+NFIL3,1111,False,up
+NR4A2,1112,False,up

@@ -1,0 +1,449 @@
+cohort,age,predicted_age,age_group
+CIMA (5-fold CV),22.0,29.39,young
+CIMA (5-fold CV),22.0,25.794,young
+CIMA (5-fold CV),24.0,27.427,young
+CIMA (5-fold CV),27.0,32.243,young
+CIMA (5-fold CV),29.0,28.003,young
+CIMA (5-fold CV),36.0,34.236,intermediate
+CIMA (5-fold CV),44.0,53.052,intermediate
+CIMA (5-fold CV),70.0,33.905,aged
+CIMA (5-fold CV),57.0,53.978,aged
+CIMA (5-fold CV),57.0,46.372,aged
+CIMA (5-fold CV),35.0,29.283,intermediate
+CIMA (5-fold CV),32.0,32.764,young
+CIMA (5-fold CV),28.0,28.481,young
+CIMA (5-fold CV),34.0,32.565,intermediate
+CIMA (5-fold CV),42.0,39.937,intermediate
+CIMA (5-fold CV),32.0,34.003,young
+CIMA (5-fold CV),45.0,48.598,intermediate
+CIMA (5-fold CV),29.0,24.303,young
+CIMA (5-fold CV),32.0,26.536,young
+CIMA (5-fold CV),43.0,38.961,intermediate
+CIMA (5-fold CV),65.0,54.897,aged
+CIMA (5-fold CV),50.0,42.636,intermediate
+CIMA (5-fold CV),42.0,42.943,intermediate
+CIMA (5-fold CV),35.0,27.786,intermediate
+CIMA (5-fold CV),74.0,60.207,aged
+CIMA (5-fold CV),59.0,45.709,aged
+CIMA (5-fold CV),31.0,27.127,young
+CIMA (5-fold CV),61.0,57.305,aged
+CIMA (5-fold CV),30.0,34.032,young
+CIMA (5-fold CV),34.0,26.09,intermediate
+CIMA (5-fold CV),47.0,55.588,intermediate
+CIMA (5-fold CV),25.0,29.268,young
+CIMA (5-fold CV),25.0,45.609,young
+CIMA (5-fold CV),63.0,53.332,aged
+CIMA (5-fold CV),51.0,50.64,aged
+CIMA (5-fold CV),35.0,25.814,intermediate
+CIMA (5-fold CV),23.0,29.003,young
+CIMA (5-fold CV),77.0,60.114,aged
+CIMA (5-fold CV),22.0,31.179,young
+CIMA (5-fold CV),69.0,51.397,aged
+CIMA (5-fold CV),22.0,30.285,young
+CIMA (5-fold CV),56.0,57.229,aged
+CIMA (5-fold CV),24.0,24.445,young
+CIMA (5-fold CV),58.0,50.083,aged
+CIMA (5-fold CV),25.0,27.004,young
+CIMA (5-fold CV),31.0,43.72,young
+CIMA (5-fold CV),30.0,27.69,young
+CIMA (5-fold CV),43.0,39.73,intermediate
+CIMA (5-fold CV),31.0,28.827,young
+CIMA (5-fold CV),66.0,59.671,aged
+CIMA (5-fold CV),28.0,33.749,young
+CIMA (5-fold CV),23.0,27.116,young
+CIMA (5-fold CV),22.0,28.799,young
+CIMA (5-fold CV),24.0,27.517,young
+CIMA (5-fold CV),71.0,60.999,aged
+CIMA (5-fold CV),51.0,47.338,aged
+CIMA (5-fold CV),39.0,33.727,intermediate
+CIMA (5-fold CV),40.0,37.447,intermediate
+CIMA (5-fold CV),35.0,30.917,intermediate
+CIMA (5-fold CV),36.0,34.265,intermediate
+CIMA (5-fold CV),60.0,61.908,aged
+CIMA (5-fold CV),62.0,66.827,aged
+CIMA (5-fold CV),38.0,28.071,intermediate
+CIMA (5-fold CV),29.0,30.282,young
+CIMA (5-fold CV),33.0,28.974,young
+CIMA (5-fold CV),25.0,25.55,young
+CIMA (5-fold CV),28.0,23.735,young
+CIMA (5-fold CV),26.0,28.524,young
+CIMA (5-fold CV),27.0,30.777,young
+CIMA (5-fold CV),28.0,27.167,young
+CIMA (5-fold CV),26.0,30.562,young
+CIMA (5-fold CV),25.0,28.522,young
+CIMA (5-fold CV),28.0,25.634,young
+CIMA (5-fold CV),29.0,29.019,young
+CIMA (5-fold CV),24.0,26.669,young
+CIMA (5-fold CV),25.0,27.387,young
+CIMA (5-fold CV),32.0,29.553,young
+CIMA (5-fold CV),27.0,26.904,young
+CIMA (5-fold CV),28.0,27.976,young
+CIMA (5-fold CV),26.0,25.021,young
+CIMA (5-fold CV),24.0,23.656,young
+CIMA (5-fold CV),31.0,26.47,young
+CIMA (5-fold CV),37.0,29.847,intermediate
+CIMA (5-fold CV),30.0,46.389,young
+CIMA (5-fold CV),27.0,32.095,young
+CIMA (5-fold CV),39.0,40.779,intermediate
+CIMA (5-fold CV),48.0,45.743,intermediate
+CIMA (5-fold CV),30.0,31.351,young
+CIMA (5-fold CV),27.0,30.727,young
+CIMA (5-fold CV),27.0,29.757,young
+CIMA (5-fold CV),24.0,24.451,young
+CIMA (5-fold CV),30.0,29.329,young
+CIMA (5-fold CV),28.0,28.021,young
+CIMA (5-fold CV),29.0,27.166,young
+CIMA (5-fold CV),36.0,30.99,intermediate
+CIMA (5-fold CV),23.0,26.506,young
+CIMA (5-fold CV),53.0,60.091,aged
+CIMA (5-fold CV),26.0,42.307,young
+CIMA (5-fold CV),34.0,38.29,intermediate
+CIMA (5-fold CV),26.0,26.924,young
+CIMA (5-fold CV),42.0,46.22,intermediate
+CIMA (5-fold CV),31.0,32.397,young
+CIMA (5-fold CV),25.0,26.065,young
+CIMA (5-fold CV),36.0,27.324,intermediate
+CIMA (5-fold CV),32.0,29.383,young
+CIMA (5-fold CV),31.0,42.043,young
+CIMA (5-fold CV),22.0,28.665,young
+CIMA (5-fold CV),27.0,30.066,young
+CIMA (5-fold CV),25.0,26.942,young
+CIMA (5-fold CV),35.0,27.346,intermediate
+CIMA (5-fold CV),23.0,29.241,young
+CIMA (5-fold CV),35.0,28.005,intermediate
+CIMA (5-fold CV),29.0,28.138,young
+CIMA (5-fold CV),31.0,31.638,young
+CIMA (5-fold CV),27.0,29.435,young
+CIMA (5-fold CV),22.0,26.946,young
+CIMA (5-fold CV),35.0,31.663,intermediate
+CIMA (5-fold CV),27.0,27.566,young
+CIMA (5-fold CV),28.0,32.003,young
+CIMA (5-fold CV),39.0,38.713,intermediate
+CIMA (5-fold CV),32.0,30.945,young
+CIMA (5-fold CV),28.0,30.233,young
+CIMA (5-fold CV),27.0,32.006,young
+CIMA (5-fold CV),25.0,27.508,young
+CIMA (5-fold CV),32.0,26.353,young
+CIMA (5-fold CV),35.0,49.551,intermediate
+CIMA (5-fold CV),21.0,25.389,young
+CIMA (5-fold CV),24.0,27.452,young
+CIMA (5-fold CV),30.0,29.304,young
+CIMA (5-fold CV),29.0,27.906,young
+CIMA (5-fold CV),23.0,26.21,young
+CIMA (5-fold CV),32.0,27.033,young
+CIMA (5-fold CV),27.0,25.21,young
+CIMA (5-fold CV),25.0,26.35,young
+CIMA (5-fold CV),32.0,30.608,young
+CIMA (5-fold CV),31.0,26.09,young
+CIMA (5-fold CV),21.0,28.512,young
+CIMA (5-fold CV),25.0,24.735,young
+CIMA (5-fold CV),24.0,25.744,young
+CIMA (5-fold CV),31.0,25.702,young
+CIMA (5-fold CV),32.0,27.65,young
+CIMA (5-fold CV),24.0,24.922,young
+CIMA (5-fold CV),29.0,28.683,young
+CIMA (5-fold CV),34.0,33.088,intermediate
+CIMA (5-fold CV),34.0,28.409,intermediate
+CIMA (5-fold CV),65.0,66.084,aged
+CIMA (5-fold CV),31.0,30.32,young
+CIMA (5-fold CV),35.0,41.46,intermediate
+CIMA (5-fold CV),64.0,62.031,aged
+CIMA (5-fold CV),37.0,38.679,intermediate
+CIMA (5-fold CV),27.0,27.459,young
+CIMA (5-fold CV),32.0,30.03,young
+CIMA (5-fold CV),31.0,28.004,young
+CIMA (5-fold CV),25.0,25.766,young
+CIMA (5-fold CV),33.0,29.427,young
+CIMA (5-fold CV),29.0,28.252,young
+CIMA (5-fold CV),43.0,33.914,intermediate
+CIMA (5-fold CV),35.0,30.389,intermediate
+CIMA (5-fold CV),30.0,31.685,young
+CIMA (5-fold CV),22.0,26.95,young
+CIMA (5-fold CV),24.0,25.777,young
+CIMA (5-fold CV),21.0,25.34,young
+CIMA (5-fold CV),25.0,26.168,young
+CIMA (5-fold CV),20.0,26.014,young
+CIMA (5-fold CV),29.0,29.839,young
+CIMA (5-fold CV),23.0,26.906,young
+CIMA (5-fold CV),27.0,25.899,young
+CIMA (5-fold CV),32.0,30.493,young
+CIMA (5-fold CV),29.0,40.521,young
+CIMA (5-fold CV),30.0,31.376,young
+CIMA (5-fold CV),36.0,28.442,intermediate
+CIMA (5-fold CV),49.0,39.304,intermediate
+CIMA (5-fold CV),27.0,28.361,young
+CIMA (5-fold CV),25.0,26.983,young
+CIMA (5-fold CV),27.0,31.584,young
+CIMA (5-fold CV),24.0,30.842,young
+CIMA (5-fold CV),69.0,61.738,aged
+CIMA (5-fold CV),30.0,34.632,young
+CIMA (5-fold CV),48.0,41.476,intermediate
+CIMA (5-fold CV),28.0,28.161,young
+CIMA (5-fold CV),26.0,25.572,young
+CIMA (5-fold CV),70.0,62.885,aged
+CIMA (5-fold CV),22.0,25.594,young
+CIMA (5-fold CV),26.0,28.649,young
+CIMA (5-fold CV),26.0,31.825,young
+CIMA (5-fold CV),34.0,27.345,intermediate
+CIMA (5-fold CV),34.0,28.621,intermediate
+CIMA (5-fold CV),30.0,25.908,young
+CIMA (5-fold CV),25.0,25.928,young
+CIMA (5-fold CV),27.0,27.114,young
+CIMA (5-fold CV),26.0,25.561,young
+CIMA (5-fold CV),26.0,28.493,young
+CIMA (5-fold CV),27.0,29.219,young
+CIMA (5-fold CV),26.0,25.757,young
+CIMA (5-fold CV),28.0,26.422,young
+CIMA (5-fold CV),23.0,29.299,young
+CIMA (5-fold CV),23.0,26.509,young
+CIMA (5-fold CV),29.0,33.195,young
+CIMA (5-fold CV),25.0,24.494,young
+CIMA (5-fold CV),23.0,27.697,young
+CIMA (5-fold CV),36.0,27.631,intermediate
+CIMA (5-fold CV),24.0,25.923,young
+CIMA (5-fold CV),24.0,26.225,young
+CIMA (5-fold CV),26.0,26.779,young
+CIMA (5-fold CV),35.0,43.659,intermediate
+CIMA (5-fold CV),22.0,25.861,young
+CIMA (5-fold CV),37.0,26.807,intermediate
+CIMA (5-fold CV),59.0,56.255,aged
+CIMA (5-fold CV),23.0,23.6,young
+CIMA (5-fold CV),21.0,26.181,young
+CIMA (5-fold CV),22.0,24.08,young
+CIMA (5-fold CV),26.0,25.641,young
+CIMA (5-fold CV),27.0,27.875,young
+CIMA (5-fold CV),23.0,25.764,young
+CIMA (5-fold CV),42.0,42.245,intermediate
+CIMA (5-fold CV),57.0,60.259,aged
+CIMA (5-fold CV),33.0,27.985,young
+CIMA (5-fold CV),22.0,26.107,young
+CIMA (5-fold CV),32.0,27.638,young
+CIMA (5-fold CV),26.0,25.936,young
+CIMA (5-fold CV),26.0,25.325,young
+CIMA (5-fold CV),27.0,28.831,young
+CIMA (5-fold CV),25.0,28.028,young
+CIMA (5-fold CV),25.0,28.743,young
+CIMA (5-fold CV),28.0,26.126,young
+CIMA (5-fold CV),29.0,26.811,young
+CIMA (5-fold CV),36.0,29.576,intermediate
+CIMA (5-fold CV),26.0,28.387,young
+CIMA (5-fold CV),54.0,58.923,aged
+CIMA (5-fold CV),27.0,26.913,young
+CIMA (5-fold CV),24.0,26.547,young
+CIMA (5-fold CV),35.0,32.166,intermediate
+CIMA (5-fold CV),26.0,26.443,young
+CIMA (5-fold CV),27.0,29.861,young
+CIMA (5-fold CV),37.0,42.298,intermediate
+CIMA (5-fold CV),25.0,34.208,young
+CIMA (5-fold CV),26.0,24.674,young
+CIMA (5-fold CV),40.0,45.98,intermediate
+CIMA (5-fold CV),39.0,49.907,intermediate
+CIMA (5-fold CV),29.0,25.468,young
+CIMA (5-fold CV),21.0,27.709,young
+CIMA (5-fold CV),26.0,25.856,young
+CIMA (5-fold CV),29.0,26.929,young
+CIMA (5-fold CV),24.0,26.125,young
+CIMA (5-fold CV),26.0,27.787,young
+CIMA (5-fold CV),25.0,28.092,young
+CIMA (5-fold CV),27.0,25.935,young
+CIMA (5-fold CV),26.0,32.177,young
+CIMA (5-fold CV),25.0,28.021,young
+CIMA (5-fold CV),29.0,27.442,young
+CIMA (5-fold CV),25.0,25.811,young
+CIMA (5-fold CV),29.0,40.377,young
+CIMA (5-fold CV),26.0,26.944,young
+CIMA (5-fold CV),27.0,27.359,young
+CIMA (5-fold CV),23.0,28.253,young
+CIMA (5-fold CV),27.0,29.945,young
+CIMA (5-fold CV),33.0,29.998,young
+CIMA (5-fold CV),21.0,25.881,young
+CIMA (5-fold CV),22.0,25.168,young
+CIMA (5-fold CV),28.0,24.756,young
+CIMA (5-fold CV),23.0,25.828,young
+CIMA (5-fold CV),24.0,27.875,young
+CIMA (5-fold CV),26.0,32.717,young
+CIMA (5-fold CV),33.0,26.442,young
+CIMA (5-fold CV),26.0,27.194,young
+CIMA (5-fold CV),35.0,31.633,intermediate
+CIMA (5-fold CV),30.0,28.203,young
+CIMA (5-fold CV),34.0,34.693,intermediate
+CIMA (5-fold CV),33.0,27.195,young
+CIMA (5-fold CV),25.0,29.82,young
+CIMA (5-fold CV),42.0,35.72,intermediate
+CIMA (5-fold CV),57.0,51.612,aged
+CIMA (5-fold CV),23.0,26.508,young
+CIMA (5-fold CV),27.0,27.429,young
+CIMA (5-fold CV),26.0,27.287,young
+CIMA (5-fold CV),57.0,56.038,aged
+CIMA (5-fold CV),26.0,26.352,young
+CIMA (5-fold CV),29.0,29.073,young
+CIMA (5-fold CV),24.0,28.545,young
+CIMA (5-fold CV),25.0,29.601,young
+CIMA (5-fold CV),26.0,26.537,young
+CIMA (5-fold CV),24.0,28.087,young
+CIMA (5-fold CV),24.0,26.456,young
+CIMA (5-fold CV),25.0,24.862,young
+CIMA (5-fold CV),23.0,25.705,young
+CIMA (5-fold CV),28.0,30.617,young
+CIMA (5-fold CV),25.0,26.039,young
+CIMA (5-fold CV),29.0,27.37,young
+CIMA (5-fold CV),36.0,26.29,intermediate
+CIMA (5-fold CV),29.0,27.77,young
+CIMA (5-fold CV),29.0,27.286,young
+CIMA (5-fold CV),29.0,26.328,young
+CIMA (5-fold CV),33.0,26.79,young
+CIMA (5-fold CV),24.0,25.906,young
+CIMA (5-fold CV),30.0,27.124,young
+CIMA (5-fold CV),27.0,26.182,young
+CIMA (5-fold CV),34.0,31.482,intermediate
+CIMA (5-fold CV),27.0,27.87,young
+CIMA (5-fold CV),30.0,34.825,young
+CIMA (5-fold CV),29.0,32.073,young
+CIMA (5-fold CV),36.0,31.251,intermediate
+CIMA (5-fold CV),33.0,31.495,young
+CIMA (5-fold CV),26.0,30.625,young
+CIMA (5-fold CV),28.0,30.199,young
+CIMA (5-fold CV),59.0,63.016,aged
+CIMA (5-fold CV),27.0,24.058,young
+CIMA (5-fold CV),24.0,34.272,young
+CIMA (5-fold CV),30.0,28.787,young
+CIMA (5-fold CV),28.0,26.34,young
+CIMA (5-fold CV),32.0,31.113,young
+CIMA (5-fold CV),35.0,33.312,intermediate
+CIMA (5-fold CV),27.0,27.142,young
+CIMA (5-fold CV),27.0,26.022,young
+CIMA (5-fold CV),28.0,29.27,young
+CIMA (5-fold CV),28.0,27.082,young
+CIMA (5-fold CV),25.0,25.438,young
+CIMA (5-fold CV),27.0,33.001,young
+CIMA (5-fold CV),27.0,25.902,young
+CIMA (5-fold CV),37.0,31.574,intermediate
+CIMA (5-fold CV),37.0,39.565,intermediate
+CIMA (5-fold CV),33.0,30.508,young
+CIMA (5-fold CV),22.0,27.673,young
+CIMA (5-fold CV),33.0,27.774,young
+CIMA (5-fold CV),27.0,28.168,young
+CIMA (5-fold CV),27.0,24.439,young
+CIMA (5-fold CV),38.0,27.347,intermediate
+CIMA (5-fold CV),26.0,39.724,young
+CIMA (5-fold CV),27.0,29.433,young
+CIMA (5-fold CV),22.0,29.827,young
+CIMA (5-fold CV),63.0,57.66,aged
+CIMA (5-fold CV),54.0,42.068,aged
+CIMA (5-fold CV),44.0,36.818,intermediate
+CIMA (5-fold CV),55.0,55.998,aged
+CIMA (5-fold CV),43.0,47.95,intermediate
+CIMA (5-fold CV),63.0,46.796,aged
+CIMA (5-fold CV),41.0,43.166,intermediate
+CIMA (5-fold CV),57.0,60.097,aged
+CIMA (5-fold CV),40.0,48.684,intermediate
+CIMA (5-fold CV),40.0,34.028,intermediate
+CIMA (5-fold CV),41.0,28.15,intermediate
+CIMA (5-fold CV),40.0,29.221,intermediate
+CIMA (5-fold CV),59.0,39.499,aged
+CIMA (5-fold CV),60.0,45.278,aged
+CIMA (5-fold CV),51.0,33.127,aged
+CIMA (5-fold CV),54.0,56.952,aged
+CIMA (5-fold CV),47.0,38.666,intermediate
+CIMA (5-fold CV),47.0,47.21,intermediate
+CIMA (5-fold CV),41.0,33.612,intermediate
+CIMA (5-fold CV),44.0,34.52,intermediate
+CIMA (5-fold CV),41.0,42.475,intermediate
+CIMA (5-fold CV),49.0,51.161,intermediate
+CIMA (5-fold CV),62.0,56.496,aged
+CIMA (5-fold CV),57.0,53.652,aged
+CIMA (5-fold CV),47.0,56.656,intermediate
+CIMA (5-fold CV),41.0,46.968,intermediate
+CIMA (5-fold CV),58.0,58.863,aged
+CIMA (5-fold CV),43.0,55.259,intermediate
+CIMA (5-fold CV),68.0,56.783,aged
+CIMA (5-fold CV),60.0,32.231,aged
+CIMA (5-fold CV),61.0,49.811,aged
+CIMA (5-fold CV),46.0,44.297,intermediate
+CIMA (5-fold CV),76.0,46.731,aged
+CIMA (5-fold CV),66.0,53.878,aged
+CIMA (5-fold CV),59.0,50.992,aged
+CIMA (5-fold CV),77.0,56.093,aged
+CIMA (5-fold CV),62.0,54.752,aged
+CIMA (5-fold CV),41.0,46.235,intermediate
+CIMA (5-fold CV),63.0,51.398,aged
+CIMA (5-fold CV),57.0,54.314,aged
+CIMA (5-fold CV),48.0,58.282,intermediate
+CIMA (5-fold CV),61.0,54.623,aged
+CIMA (5-fold CV),58.0,60.081,aged
+CIMA (5-fold CV),41.0,44.227,intermediate
+CIMA (5-fold CV),41.0,39.443,intermediate
+CIMA (5-fold CV),42.0,57.703,intermediate
+CIMA (5-fold CV),42.0,52.371,intermediate
+CIMA (5-fold CV),70.0,61.39,aged
+CIMA (5-fold CV),59.0,48.03,aged
+CIMA (5-fold CV),48.0,40.786,intermediate
+CIMA (5-fold CV),52.0,47.74,aged
+CIMA (5-fold CV),45.0,44.412,intermediate
+CIMA (5-fold CV),57.0,57.521,aged
+CIMA (5-fold CV),50.0,53.8,intermediate
+CIMA (5-fold CV),44.0,48.409,intermediate
+CIMA (5-fold CV),48.0,35.787,intermediate
+CIMA (5-fold CV),56.0,55.958,aged
+CIMA (5-fold CV),67.0,46.497,aged
+CIMA (5-fold CV),56.0,59.967,aged
+CIMA (5-fold CV),67.0,59.984,aged
+CIMA (5-fold CV),59.0,58.353,aged
+CIMA (5-fold CV),54.0,31.563,aged
+CIMA (5-fold CV),71.0,38.023,aged
+CIMA (5-fold CV),72.0,38.68,aged
+CIMA (5-fold CV),50.0,39.964,intermediate
+GSE173590,32.0,41.635,young
+GSE173590,31.0,39.147,young
+GSE173590,29.0,32.384,young
+GSE173590,37.0,40.225,intermediate
+GSE173590,43.0,36.478,intermediate
+GSE173590,42.0,37.361,intermediate
+GSE173590,54.0,40.221,aged
+GSE173590,50.0,39.188,intermediate
+GSE173590,60.0,40.173,aged
+GSE173590,37.0,41.188,intermediate
+GSE173590,55.0,38.899,aged
+GSE173590,35.0,34.467,intermediate
+GSE173590,56.0,40.598,aged
+GSE173590,54.0,42.839,aged
+GSE173590,61.0,38.424,aged
+GSE173590,65.0,40.168,aged
+GSE173590,50.0,40.787,intermediate
+GSE173590,77.0,43.393,aged
+GSE173590,46.0,44.593,intermediate
+GSE173590,64.0,38.642,aged
+GSE173590,56.0,43.536,aged
+GSE173590,24.0,31.823,young
+GSE173590,29.0,32.725,young
+GSE173590,47.0,36.269,intermediate
+GSE173590,56.0,40.916,aged
+GSE173590,31.0,35.681,young
+GSE173590,59.0,37.432,aged
+GSE173590,57.0,42.51,aged
+GSE173590,45.0,36.446,intermediate
+GSE173590,35.0,38.379,intermediate
+GSE173590,65.0,43.551,aged
+GSE173590,52.0,39.45,aged
+GSE173590,79.0,41.12,aged
+GSE173590,58.0,43.404,aged
+GSE173590,31.0,33.704,young
+GSE173590,62.0,44.106,aged
+GSE173590,22.0,35.146,young
+GSE173590,26.0,39.033,young
+GSE214546,57.0,32.398,aged
+GSE214546,60.0,38.309,aged
+GSE214546,57.0,37.228,aged
+GSE214546,56.0,35.89,aged
+GSE214546,59.0,41.404,aged
+GSE214546,56.0,38.855,aged
+GSE214546,55.0,36.592,aged
+GSE214546,63.0,43.343,aged
+GSE214546,11.0,32.323,young
+GSE214546,11.0,29.135,young
+GSE214546,11.0,32.594,young
+GSE214546,11.0,31.131,young
+GSE214546,11.0,36.525,young
+GSE214546,11.0,32.72,young
+GSE214546,11.0,33.427,young
+GSE214546,11.0,29.894,young
